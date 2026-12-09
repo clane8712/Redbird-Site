@@ -13,19 +13,27 @@
     PORTAL_API: 'https://script.google.com/macros/s/AKfycbxleeQ3JUPYfYr1VZl_Ac_ata1Qt8sjY_I9SsanvVf2Zy07jn_daHUQbet3PPL_bGVJaw/exec'   // Chris's Portal.gs: everything goes through here
   }, window.RB_PORTAL_CFG || {});
 
-  // Prices from the current portal; steps are Scott's case sizes (Nov 13).
+  // Standard prices (the server sends each shop's own); steps are Scott's case sizes (Nov 13).
+  // Dec 9: 1g 2pk / 5pk / 14pk and the 0.5g 28pk. Party packs (14pk, 28pk) go by 5.
+  // sku = the size label saved on the reservation (never rename one); name = what people read.
+  // grp splits pre-rolls into a 1g table and a 0.5g table on desktop; chip = the size filter button.
   var SIZES = [
-    { k: '35',  sec: 'flower', col: '3.5g', lab: '3.5g',      sku: '3.5g Flower', price: 10,    step: 10 },
-    { k: '7',   sec: 'flower', col: '7g',   lab: '7g',        sku: '7g Flower',   price: 16.66, step: 5 },
-    { k: 'pm',  sec: 'flower', col: '14g',  lab: 'Micro 14g', sku: '14g Micros',  price: 33.33, step: 5 },
-    { k: '28',  sec: 'flower', col: '28g',  lab: '28g',       sku: '28g Flower',  price: 60,    step: 1 },
-    { k: 'j1',  sec: 'pre',    col: '1g',   lab: '1g single', sku: '1g Singles',  price: 2,     step: 25 },
-    { k: 'j2',  sec: 'pre',    col: '2pk',  lab: '2pk',       sku: '2pk Joints',  price: 2.5,   step: 25 },
-    { k: 'j10', sec: 'pre',    col: '10pk', lab: '10pk',      sku: '10pk Joints', price: 10,    step: 10 }
+    { k: '35',    sec: 'flower', col: '3.5g',   lab: '3.5g',      chip: '3.5g',     sku: '3.5g Flower',    name: '3.5g Flower',      price: 10,    step: 10 },
+    { k: '7',     sec: 'flower', col: '7g',     lab: '7g',        chip: '7g',       sku: '7g Flower',      name: '7g Flower',        price: 16.66, step: 5 },
+    { k: 'pm',    sec: 'flower', col: '14g',    lab: 'Micro 14g', chip: '14g',      sku: '14g Micros',     name: '14g Micro Buds',   price: 33.33, step: 5 },
+    { k: '28',    sec: 'flower', col: '28g',    lab: '28g',       chip: '28g',      sku: '28g Flower',     name: '28g Flower',       price: 60,    step: 1 },
+    { k: 'j1',    sec: 'pre', grp: 'g1', col: 'Single', lab: '1g single',  chip: '1g',       sku: '1g Singles',     name: '1g Single Joints', price: 2,     step: 25 },
+    { k: 'j1x2',  sec: 'pre', grp: 'g1', col: '2pk',    lab: '1g 2pk',     chip: '1g 2pk',   sku: '1g 2pk Joints',  name: '1g Joints 2pk',    price: 4,     step: 25 },
+    { k: 'j1x5',  sec: 'pre', grp: 'g1', col: '5pk',    lab: '1g 5pk',     chip: '1g 5pk',   sku: '1g 5pk Joints',  name: '1g Joints 5pk',    price: 10,    step: 10 },
+    { k: 'j1x14', sec: 'pre', grp: 'g1', col: '14pk',   lab: '1g 14pk',    chip: '1g 14pk',  sku: '1g 14pk Joints', name: '1g Joints 14pk',   price: 20,    step: 5 },
+    { k: 'j2',    sec: 'pre', grp: 'g5', col: '2pk',    lab: '0.5g 2pk',   chip: '.5g 2pk',  sku: '2pk Joints',     name: '0.5g Joints 2pk',  price: 2.5,   step: 25 },
+    { k: 'j10',   sec: 'pre', grp: 'g5', col: '10pk',   lab: '0.5g 10pk',  chip: '.5g 10pk', sku: '10pk Joints',    name: '0.5g Joints 10pk', price: 10,    step: 10 },
+    { k: 'j28',   sec: 'pre', grp: 'g5', col: '28pk',   lab: '0.5g 28pk',  chip: '.5g 28pk', sku: '28pk Joints',    name: '0.5g Joints 28pk', price: 20,    step: 5 }
   ];
   var SIZE = {}; SIZES.forEach(function (z) { SIZE[z.k] = z; });
-  var CHIPS = [['Flower', ['35', '7', '28']], ['Micro Buds', ['pm']], ['Pre-rolls', ['j1', 'j2', 'j10']]];
-  var SEC_NAME = { flower: 'Flower', pre: 'Pre-rolls' };
+  var CHIPS = [['Flower', ['35', '7', '28']], ['Micro Buds', ['pm']], ['Pre-rolls', ['j1', 'j1x2', 'j1x5', 'j1x14', 'j2', 'j10', 'j28']]];
+  var SEC_NAME = { flower: 'Flower', pre: 'Pre-rolls' }, GRP_NAME = { g1: '1g joints', g5: '0.5g joints' };
+  function nameOf(sku) { for (var i = 0; i < SIZES.length; i++) if (SIZES[i].sku === sku) return SIZES[i].name; return sku; }
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var LOCK_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9A9AA2" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
@@ -177,7 +185,7 @@
     var a = locked ? ' data-act="locked"' : '';
     return '<span class="rbp-q' + (n ? ' has' : '') + '" data-w="' + weekId + '" data-p="' + p + '">' +
       '<button type="button" tabindex="-1"' + (a || ' data-act="step" data-d="-' + z.step + '"') + ' aria-label="Remove ' + z.step + '">−' + z.step + '</button>' +
-      '<input type="number" min="0" inputmode="numeric" placeholder="0" value="' + (n || '') + '"' + (locked ? ' readonly data-act="locked"' : '') + ' aria-label="' + esc(z.sku) + ' quantity">' +
+      '<input type="number" min="0" inputmode="numeric" placeholder="0" value="' + (n || '') + '"' + (locked ? ' readonly data-act="locked"' : '') + ' aria-label="' + esc(z.name) + ' quantity">' +
       '<button type="button" tabindex="-1"' + (a || ' data-act="step" data-d="' + z.step + '"') + ' aria-label="Add ' + z.step + '">+' + z.step + '</button></span>';
   }
 
@@ -202,17 +210,22 @@
         g.list.forEach(function (s) {
           html += '<div class="rbp-sc"><div class="rbp-sc-top"><div><span class="rbp-mono rbp-sc-kind">' + SEC_NAME[sec] + '</span><b>' + esc(s.n) + '</b>' + betaTag(s) + '</div>' + typePill(s.t) + '</div>' +
             (locked
-              ? '<div class="rbp-sizechips"><div>' + g.sizes.map(function (z) { return '<span>' + z.col + '</span>'; }).join('') + '</div><button type="button" class="rbp-add" data-act="locked">+ Add</button></div>'
+              ? '<div class="rbp-sizechips"><div>' + g.sizes.map(function (z) { return '<span>' + z.chip + '</span>'; }).join('') + '</div><button type="button" class="rbp-add" data-act="locked">+ Add</button></div>'
               : g.sizes.map(function (z) { return '<div class="rbp-sizerow"><span>' + z.lab + ' <i>· ' + money(priceOf(z)) + '</i></span>' + qctl(id, pid(w, s.n, z.k), z) + '</div>'; }).join('')) + '</div>';
         });
         return;
       }
-      html += '<table class="rbp-table"><thead><tr><th class="rbp-mono">' + SEC_NAME[sec] + '</th>' +
-        g.sizes.map(function (z) { return '<th>' + z.col + (locked ? '' : '<div class="rbp-per">' + money(priceOf(z)) + '/u</div>') + '</th>'; }).join('') + '</tr></thead><tbody>' +
-        g.list.map(function (s) {
-          return '<tr><td><span class="rbp-name">' + esc(s.n) + '</span>' + betaTag(s) + typePill(s.t) + '</td>' +
-            g.sizes.map(function (z) { return '<td>' + qctl(id, pid(w, s.n, z.k), z, locked) + '</td>'; }).join('') + '</tr>';
-        }).join('') + '</tbody></table>';
+      // Dec 9: pre-rolls are two tables (1g joints, 0.5g joints) so seven sizes never crowd one row
+      var parts = sec === 'pre' ? ['g1', 'g5'].map(function (gk) { return [GRP_NAME[gk], g.sizes.filter(function (z) { return z.grp === gk; })]; }) : [[SEC_NAME[sec], g.sizes]];
+      parts.forEach(function (part) {
+        var zs = part[1]; if (!zs.length) return;
+        html += '<table class="rbp-table"><thead><tr><th class="rbp-mono">' + part[0] + '</th>' +
+          zs.map(function (z) { return '<th>' + z.col + (locked ? '' : '<div class="rbp-per">' + money(priceOf(z)) + '/u</div>') + '</th>'; }).join('') + '</tr></thead><tbody>' +
+          g.list.map(function (s) {
+            return '<tr><td><span class="rbp-name">' + esc(s.n) + '</span>' + betaTag(s) + typePill(s.t) + '</td>' +
+              zs.map(function (z) { return '<td>' + qctl(id, pid(w, s.n, z.k), z, locked) + '</td>'; }).join('') + '</tr>';
+          }).join('') + '</tbody></table>';
+      });
     });
     return html;
   }
@@ -321,7 +334,7 @@
       var keys = CHIPS[g][1], all = keys.every(function (k) { return S.sizes[k]; });
       html += '<div class="rbp-seg2" role="group" aria-label="Size"><span class="rbp-mono">Size</span>' + keys.map(function (k) {
         var on = !all && !!S.sizes[k];
-        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '" data-act="psize" data-k="' + k + '" aria-pressed="' + on + '">' + SIZE[k].col + '</button>';
+        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '" data-act="psize" data-k="' + k + '" aria-pressed="' + on + '">' + SIZE[k].chip + '</button>';
       }).join('') + (all ? '<span class="rbp-seg2-hint">All sizes</span>' : '') + '</div>';
     }
     return html + '</div>';
@@ -334,7 +347,7 @@
     html += CHIPS.map(function (g) {
       return '<div class="rbp-chipgroup"><span class="rbp-mono">' + g[0] + '</span>' + g[1].map(function (k) {
         var on = !locked && S.sizes[k];
-        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '"' + (L || ' data-act="size" data-k="' + k + '"') + ' aria-pressed="' + !!on + '">' + SIZE[k].col + '</button>';
+        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '"' + (L || ' data-act="size" data-k="' + k + '"') + ' aria-pressed="' + !!on + '">' + SIZE[k].chip + '</button>';
       }).join('') + '</div>';
     }).join('<span class="rbp-sep"></span>');
     if (!locked && (S.q || Object.keys(S.sizes).some(function (k) { return S.sizes[k]; }))) html += '<button type="button" class="rbp-clear" data-act="clear">Clear</button>';
@@ -401,7 +414,7 @@
               var p = pid(w, st.n, z.k), n = c[p]; if (!n) return;
               rows += '<div class="rbp-ritem"><div class="rbp-ritem-name"><b>' + esc(st.n) + '</b>' + betaTag(st) + typePill(st.t) + '</div>' +
                 '<div class="rbp-ritem-ctl">' + qctl(id, p, z) + '<span class="rbp-line" data-line="' + p + '">' + cents(n * priceOf(z)) + '</span>' +
-                '<button type="button" class="rbp-trash" data-act="remove" data-w="' + id + '" data-p="' + p + '" aria-label="Remove ' + esc(st.n) + ' ' + z.sku + '" title="Remove">' + TRASH + '</button></div></div>';
+                '<button type="button" class="rbp-trash" data-act="remove" data-w="' + id + '" data-p="' + p + '" aria-label="Remove ' + esc(st.n) + ' ' + z.name + '" title="Remove">' + TRASH + '</button></div></div>';
             });
             if (rows) html += zhead(z.sku, money(priceOf(z))) + rows;
           });
@@ -456,7 +469,7 @@
   }
 
   // Size heading inside a week: "3.5g Flower  $10.00 each"
-  function zhead(sku, price) { return '<div class="rbp-zhead"><b>' + esc(sku) + '</b><span>' + price + ' each</span></div>'; }
+  function zhead(sku, price) { return '<div class="rbp-zhead"><b>' + esc(nameOf(sku)) + '</b><span>' + price + ' each</span></div>'; }
   // A week's items by size, in menu order. The heading price is this shop's normal price for the size.
   function bySize(items) {
     var by = {}, order = [];
