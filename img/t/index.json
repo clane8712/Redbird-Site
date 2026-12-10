@@ -1,0 +1,1898 @@
+{
+"template": "tile-v1",
+"strains": {
+"Hella Jelly": {
+"type": "Sativa",
+"beta": true,
+"hash": "22350aacc9b3fb2d",
+"files": [
+"img/t/3.5g/Hella-Jelly_3.5g.png",
+"img/t/7g/Hella-Jelly_7g.png",
+"img/t/14g/Hella-Jelly_14g.png",
+"img/t/28g/Hella-Jelly_28g.png",
+"img/t/General/Hella-Jelly_General.png",
+"img/t/Flower/Hella-Jelly_Flower.png",
+"img/t/Pre-Roll/Hella-Jelly_Pre-Roll.png",
+"img/t/Infused/Hella-Jelly_Infused.png",
+"img/t/Micro/Hella-Jelly_Micro.png"
+]
+},
+"Pure Thai": {
+"type": "Sativa",
+"beta": true,
+"hash": "22350aacc9b3fb2d",
+"files": [
+"img/t/3.5g/Pure-Thai_3.5g.png",
+"img/t/7g/Pure-Thai_7g.png",
+"img/t/14g/Pure-Thai_14g.png",
+"img/t/28g/Pure-Thai_28g.png",
+"img/t/General/Pure-Thai_General.png",
+"img/t/Flower/Pure-Thai_Flower.png",
+"img/t/Pre-Roll/Pure-Thai_Pre-Roll.png",
+"img/t/Infused/Pure-Thai_Infused.png",
+"img/t/Micro/Pure-Thai_Micro.png"
+]
+},
+"Sour Melon": {
+"type": "Indica",
+"beta": true,
+"hash": "f65f982d83a15345",
+"files": [
+"img/t/3.5g/Sour-Melon_3.5g.png",
+"img/t/7g/Sour-Melon_7g.png",
+"img/t/14g/Sour-Melon_14g.png",
+"img/t/28g/Sour-Melon_28g.png",
+"img/t/General/Sour-Melon_General.png",
+"img/t/Flower/Sour-Melon_Flower.png",
+"img/t/Pre-Roll/Sour-Melon_Pre-Roll.png",
+"img/t/Infused/Sour-Melon_Infused.png",
+"img/t/Micro/Sour-Melon_Micro.png"
+]
+},
+"Blue Dream": {
+"type": "Sativa",
+"beta": false,
+"hash": "7b40b49f324242da",
+"files": [
+"img/t/3.5g/Blue-Dream_3.5g.png",
+"img/t/7g/Blue-Dream_7g.png",
+"img/t/14g/Blue-Dream_14g.png",
+"img/t/28g/Blue-Dream_28g.png",
+"img/t/General/Blue-Dream_General.png",
+"img/t/Flower/Blue-Dream_Flower.png",
+"img/t/Pre-Roll/Blue-Dream_Pre-Roll.png",
+"img/t/Infused/Blue-Dream_Infused.png",
+"img/t/Micro/Blue-Dream_Micro.png"
+]
+},
+"Blueberry Haze": {
+"type": "Sativa",
+"beta": false,
+"hash": "6fad3de65fa26577",
+"files": [
+"img/t/3.5g/Blueberry-Haze_3.5g.png",
+"img/t/7g/Blueberry-Haze_7g.png",
+"img/t/14g/Blueberry-Haze_14g.png",
+"img/t/28g/Blueberry-Haze_28g.png",
+"img/t/General/Blueberry-Haze_General.png",
+"img/t/Flower/Blueberry-Haze_Flower.png",
+"img/t/Pre-Roll/Blueberry-Haze_Pre-Roll.png",
+"img/t/Infused/Blueberry-Haze_Infused.png",
+"img/t/Micro/Blueberry-Haze_Micro.png"
+]
+},
+"Cherry Concussion": {
+"type": "Indica",
+"beta": true,
+"hash": "283cabe660c887bb",
+"files": [
+"img/t/3.5g/Cherry-Concussion_3.5g.png",
+"img/t/7g/Cherry-Concussion_7g.png",
+"img/t/14g/Cherry-Concussion_14g.png",
+"img/t/28g/Cherry-Concussion_28g.png",
+"img/t/General/Cherry-Concussion_General.png",
+"img/t/Flower/Cherry-Concussion_Flower.png",
+"img/t/Pre-Roll/Cherry-Concussion_Pre-Roll.png",
+"img/t/Infused/Cherry-Concussion_Infused.png",
+"img/t/Micro/Cherry-Concussion_Micro.png"
+]
+},
+"Chocolate Bars": {
+"type": "Sativa",
+"beta": false,
+"hash": "1e4fdb0307c0d28e",
+"files": [
+"img/t/3.5g/Chocolate-Bars_3.5g.png",
+"img/t/7g/Chocolate-Bars_7g.png",
+"img/t/14g/Chocolate-Bars_14g.png",
+"img/t/28g/Chocolate-Bars_28g.png",
+"img/t/General/Chocolate-Bars_General.png",
+"img/t/Flower/Chocolate-Bars_Flower.png",
+"img/t/Pre-Roll/Chocolate-Bars_Pre-Roll.png",
+"img/t/Infused/Chocolate-Bars_Infused.png",
+"img/t/Micro/Chocolate-Bars_Micro.png"
+]
+},
+"Colonel Crunch": {
+"type": "Indica",
+"beta": false,
+"hash": "de8508fb1327fbb5",
+"files": [
+"img/t/3.5g/Colonel-Crunch_3.5g.png",
+"img/t/7g/Colonel-Crunch_7g.png",
+"img/t/14g/Colonel-Crunch_14g.png",
+"img/t/28g/Colonel-Crunch_28g.png",
+"img/t/General/Colonel-Crunch_General.png",
+"img/t/Flower/Colonel-Crunch_Flower.png",
+"img/t/Pre-Roll/Colonel-Crunch_Pre-Roll.png",
+"img/t/Infused/Colonel-Crunch_Infused.png",
+"img/t/Micro/Colonel-Crunch_Micro.png"
+]
+},
+"Crumbled Lime": {
+"type": "Sativa",
+"beta": false,
+"hash": "9848154f12b315fb",
+"files": [
+"img/t/3.5g/Crumbled-Lime_3.5g.png",
+"img/t/7g/Crumbled-Lime_7g.png",
+"img/t/14g/Crumbled-Lime_14g.png",
+"img/t/28g/Crumbled-Lime_28g.png",
+"img/t/General/Crumbled-Lime_General.png",
+"img/t/Flower/Crumbled-Lime_Flower.png",
+"img/t/Pre-Roll/Crumbled-Lime_Pre-Roll.png",
+"img/t/Infused/Crumbled-Lime_Infused.png",
+"img/t/Micro/Crumbled-Lime_Micro.png"
+]
+},
+"Crunch Berries": {
+"type": "Hybrid",
+"beta": false,
+"hash": "e502894a3af80c9b",
+"files": [
+"img/t/3.5g/Crunch-Berries_3.5g.png",
+"img/t/7g/Crunch-Berries_7g.png",
+"img/t/14g/Crunch-Berries_14g.png",
+"img/t/28g/Crunch-Berries_28g.png",
+"img/t/General/Crunch-Berries_General.png",
+"img/t/Flower/Crunch-Berries_Flower.png",
+"img/t/Pre-Roll/Crunch-Berries_Pre-Roll.png",
+"img/t/Infused/Crunch-Berries_Infused.png",
+"img/t/Micro/Crunch-Berries_Micro.png"
+]
+},
+"Dosi Pop": {
+"type": "Indica",
+"beta": false,
+"hash": "87ea9dbf9d8d4377",
+"files": [
+"img/t/3.5g/Dosi-Pop_3.5g.png",
+"img/t/7g/Dosi-Pop_7g.png",
+"img/t/14g/Dosi-Pop_14g.png",
+"img/t/28g/Dosi-Pop_28g.png",
+"img/t/General/Dosi-Pop_General.png",
+"img/t/Flower/Dosi-Pop_Flower.png",
+"img/t/Pre-Roll/Dosi-Pop_Pre-Roll.png",
+"img/t/Infused/Dosi-Pop_Infused.png",
+"img/t/Micro/Dosi-Pop_Micro.png"
+]
+},
+"GMO": {
+"type": "Hybrid",
+"beta": false,
+"hash": "b7a1bdc5bb0bb7ec",
+"files": [
+"img/t/3.5g/GMO_3.5g.png",
+"img/t/7g/GMO_7g.png",
+"img/t/14g/GMO_14g.png",
+"img/t/28g/GMO_28g.png",
+"img/t/General/GMO_General.png",
+"img/t/Flower/GMO_Flower.png",
+"img/t/Pre-Roll/GMO_Pre-Roll.png",
+"img/t/Infused/GMO_Infused.png",
+"img/t/Micro/GMO_Micro.png"
+]
+},
+"Grape Cake": {
+"type": "Indica",
+"beta": false,
+"hash": "4be9586b73604e0f",
+"files": [
+"img/t/3.5g/Grape-Cake_3.5g.png",
+"img/t/7g/Grape-Cake_7g.png",
+"img/t/14g/Grape-Cake_14g.png",
+"img/t/28g/Grape-Cake_28g.png",
+"img/t/General/Grape-Cake_General.png",
+"img/t/Flower/Grape-Cake_Flower.png",
+"img/t/Pre-Roll/Grape-Cake_Pre-Roll.png",
+"img/t/Infused/Grape-Cake_Infused.png",
+"img/t/Micro/Grape-Cake_Micro.png"
+]
+},
+"Grape Pie": {
+"type": "Hybrid",
+"beta": false,
+"hash": "81ad6a3694a03297",
+"files": [
+"img/t/3.5g/Grape-Pie_3.5g.png",
+"img/t/7g/Grape-Pie_7g.png",
+"img/t/14g/Grape-Pie_14g.png",
+"img/t/28g/Grape-Pie_28g.png",
+"img/t/General/Grape-Pie_General.png",
+"img/t/Flower/Grape-Pie_Flower.png",
+"img/t/Pre-Roll/Grape-Pie_Pre-Roll.png",
+"img/t/Infused/Grape-Pie_Infused.png",
+"img/t/Micro/Grape-Pie_Micro.png"
+]
+},
+"Jungle Fruit": {
+"type": "Hybrid",
+"beta": false,
+"hash": "325ac0724b001e13",
+"files": [
+"img/t/3.5g/Jungle-Fruit_3.5g.png",
+"img/t/7g/Jungle-Fruit_7g.png",
+"img/t/14g/Jungle-Fruit_14g.png",
+"img/t/28g/Jungle-Fruit_28g.png",
+"img/t/General/Jungle-Fruit_General.png",
+"img/t/Flower/Jungle-Fruit_Flower.png",
+"img/t/Pre-Roll/Jungle-Fruit_Pre-Roll.png",
+"img/t/Infused/Jungle-Fruit_Infused.png",
+"img/t/Micro/Jungle-Fruit_Micro.png"
+]
+},
+"Kitchen Sink": {
+"type": "Hybrid",
+"beta": false,
+"hash": "285f3b8563a9c125",
+"files": [
+"img/t/3.5g/Kitchen-Sink_3.5g.png",
+"img/t/7g/Kitchen-Sink_7g.png",
+"img/t/14g/Kitchen-Sink_14g.png",
+"img/t/28g/Kitchen-Sink_28g.png",
+"img/t/General/Kitchen-Sink_General.png",
+"img/t/Flower/Kitchen-Sink_Flower.png",
+"img/t/Pre-Roll/Kitchen-Sink_Pre-Roll.png",
+"img/t/Infused/Kitchen-Sink_Infused.png",
+"img/t/Micro/Kitchen-Sink_Micro.png"
+]
+},
+"Kush Cream Cake": {
+"type": "Indica",
+"beta": false,
+"hash": "26b9b1608b2014f3",
+"files": [
+"img/t/3.5g/Kush-Cream-Cake_3.5g.png",
+"img/t/7g/Kush-Cream-Cake_7g.png",
+"img/t/14g/Kush-Cream-Cake_14g.png",
+"img/t/28g/Kush-Cream-Cake_28g.png",
+"img/t/General/Kush-Cream-Cake_General.png",
+"img/t/Flower/Kush-Cream-Cake_Flower.png",
+"img/t/Pre-Roll/Kush-Cream-Cake_Pre-Roll.png",
+"img/t/Infused/Kush-Cream-Cake_Infused.png",
+"img/t/Micro/Kush-Cream-Cake_Micro.png"
+]
+},
+"Kush Mints": {
+"type": "Hybrid",
+"beta": false,
+"hash": "1d528f94806c8ff7",
+"files": [
+"img/t/3.5g/Kush-Mints_3.5g.png",
+"img/t/7g/Kush-Mints_7g.png",
+"img/t/14g/Kush-Mints_14g.png",
+"img/t/28g/Kush-Mints_28g.png",
+"img/t/General/Kush-Mints_General.png",
+"img/t/Flower/Kush-Mints_Flower.png",
+"img/t/Pre-Roll/Kush-Mints_Pre-Roll.png",
+"img/t/Infused/Kush-Mints_Infused.png",
+"img/t/Micro/Kush-Mints_Micro.png"
+]
+},
+"LA Pop Rockz": {
+"type": "Indica",
+"beta": false,
+"hash": "a3f5cf356770eb21",
+"files": [
+"img/t/3.5g/LA-Pop-Rockz_3.5g.png",
+"img/t/7g/LA-Pop-Rockz_7g.png",
+"img/t/14g/LA-Pop-Rockz_14g.png",
+"img/t/28g/LA-Pop-Rockz_28g.png",
+"img/t/General/LA-Pop-Rockz_General.png",
+"img/t/Flower/LA-Pop-Rockz_Flower.png",
+"img/t/Pre-Roll/LA-Pop-Rockz_Pre-Roll.png",
+"img/t/Infused/LA-Pop-Rockz_Infused.png",
+"img/t/Micro/LA-Pop-Rockz_Micro.png"
+]
+},
+"LA Wedding Pop": {
+"type": "Indica",
+"beta": false,
+"hash": "60cb0ca81bfd5dc5",
+"files": [
+"img/t/3.5g/LA-Wedding-Pop_3.5g.png",
+"img/t/7g/LA-Wedding-Pop_7g.png",
+"img/t/14g/LA-Wedding-Pop_14g.png",
+"img/t/28g/LA-Wedding-Pop_28g.png",
+"img/t/General/LA-Wedding-Pop_General.png",
+"img/t/Flower/LA-Wedding-Pop_Flower.png",
+"img/t/Pre-Roll/LA-Wedding-Pop_Pre-Roll.png",
+"img/t/Infused/LA-Wedding-Pop_Infused.png",
+"img/t/Micro/LA-Wedding-Pop_Micro.png"
+]
+},
+"Miracle Fruit": {
+"type": "Sativa",
+"beta": false,
+"hash": "22c61188a76d2d04",
+"files": [
+"img/t/3.5g/Miracle-Fruit_3.5g.png",
+"img/t/7g/Miracle-Fruit_7g.png",
+"img/t/14g/Miracle-Fruit_14g.png",
+"img/t/28g/Miracle-Fruit_28g.png",
+"img/t/General/Miracle-Fruit_General.png",
+"img/t/Flower/Miracle-Fruit_Flower.png",
+"img/t/Pre-Roll/Miracle-Fruit_Pre-Roll.png",
+"img/t/Infused/Miracle-Fruit_Infused.png",
+"img/t/Micro/Miracle-Fruit_Micro.png"
+]
+},
+"Orange Cookies": {
+"type": "Hybrid",
+"beta": false,
+"hash": "1a619181a18798c3",
+"files": [
+"img/t/3.5g/Orange-Cookies_3.5g.png",
+"img/t/7g/Orange-Cookies_7g.png",
+"img/t/14g/Orange-Cookies_14g.png",
+"img/t/28g/Orange-Cookies_28g.png",
+"img/t/General/Orange-Cookies_General.png",
+"img/t/Flower/Orange-Cookies_Flower.png",
+"img/t/Pre-Roll/Orange-Cookies_Pre-Roll.png",
+"img/t/Infused/Orange-Cookies_Infused.png",
+"img/t/Micro/Orange-Cookies_Micro.png"
+]
+},
+"Raspberry Dosido": {
+"type": "Indica",
+"beta": false,
+"hash": "10b48dbd30455ae9",
+"files": [
+"img/t/3.5g/Raspberry-Dosido_3.5g.png",
+"img/t/7g/Raspberry-Dosido_7g.png",
+"img/t/14g/Raspberry-Dosido_14g.png",
+"img/t/28g/Raspberry-Dosido_28g.png",
+"img/t/General/Raspberry-Dosido_General.png",
+"img/t/Flower/Raspberry-Dosido_Flower.png",
+"img/t/Pre-Roll/Raspberry-Dosido_Pre-Roll.png",
+"img/t/Infused/Raspberry-Dosido_Infused.png",
+"img/t/Micro/Raspberry-Dosido_Micro.png"
+]
+},
+"Shipera Sour": {
+"type": "Hybrid",
+"beta": false,
+"hash": "590a637bf1c2d93c",
+"files": [
+"img/t/3.5g/Shipera-Sour_3.5g.png",
+"img/t/7g/Shipera-Sour_7g.png",
+"img/t/14g/Shipera-Sour_14g.png",
+"img/t/28g/Shipera-Sour_28g.png",
+"img/t/General/Shipera-Sour_General.png",
+"img/t/Flower/Shipera-Sour_Flower.png",
+"img/t/Pre-Roll/Shipera-Sour_Pre-Roll.png",
+"img/t/Infused/Shipera-Sour_Infused.png",
+"img/t/Micro/Shipera-Sour_Micro.png"
+]
+},
+"Sour Diesel": {
+"type": "Sativa",
+"beta": false,
+"hash": "60a0ac5f936f2683",
+"files": [
+"img/t/3.5g/Sour-Diesel_3.5g.png",
+"img/t/7g/Sour-Diesel_7g.png",
+"img/t/14g/Sour-Diesel_14g.png",
+"img/t/28g/Sour-Diesel_28g.png",
+"img/t/General/Sour-Diesel_General.png",
+"img/t/Flower/Sour-Diesel_Flower.png",
+"img/t/Pre-Roll/Sour-Diesel_Pre-Roll.png",
+"img/t/Infused/Sour-Diesel_Infused.png",
+"img/t/Micro/Sour-Diesel_Micro.png"
+]
+},
+"Tropicanna Garlic": {
+"type": "Sativa",
+"beta": false,
+"hash": "ef47e4bdd4b1d7e9",
+"files": [
+"img/t/3.5g/Tropicanna-Garlic_3.5g.png",
+"img/t/7g/Tropicanna-Garlic_7g.png",
+"img/t/14g/Tropicanna-Garlic_14g.png",
+"img/t/28g/Tropicanna-Garlic_28g.png",
+"img/t/General/Tropicanna-Garlic_General.png",
+"img/t/Flower/Tropicanna-Garlic_Flower.png",
+"img/t/Pre-Roll/Tropicanna-Garlic_Pre-Roll.png",
+"img/t/Infused/Tropicanna-Garlic_Infused.png",
+"img/t/Micro/Tropicanna-Garlic_Micro.png"
+]
+},
+"Wedding Cake": {
+"type": "Hybrid",
+"beta": false,
+"hash": "a6de045e143977c4",
+"files": [
+"img/t/3.5g/Wedding-Cake_3.5g.png",
+"img/t/7g/Wedding-Cake_7g.png",
+"img/t/14g/Wedding-Cake_14g.png",
+"img/t/28g/Wedding-Cake_28g.png",
+"img/t/General/Wedding-Cake_General.png",
+"img/t/Flower/Wedding-Cake_Flower.png",
+"img/t/Pre-Roll/Wedding-Cake_Pre-Roll.png",
+"img/t/Infused/Wedding-Cake_Infused.png",
+"img/t/Micro/Wedding-Cake_Micro.png"
+]
+},
+"White OG": {
+"type": "Indica",
+"beta": false,
+"hash": "70033de9a541a735",
+"files": [
+"img/t/3.5g/White-OG_3.5g.png",
+"img/t/7g/White-OG_7g.png",
+"img/t/14g/White-OG_14g.png",
+"img/t/28g/White-OG_28g.png",
+"img/t/General/White-OG_General.png",
+"img/t/Flower/White-OG_Flower.png",
+"img/t/Pre-Roll/White-OG_Pre-Roll.png",
+"img/t/Infused/White-OG_Infused.png",
+"img/t/Micro/White-OG_Micro.png"
+]
+},
+"Beta Hybrid": {
+"type": "Hybrid",
+"beta": true,
+"hash": "19809f09465771a4",
+"files": [
+"img/t/3.5g/Beta-Hybrid_3.5g.png",
+"img/t/7g/Beta-Hybrid_7g.png",
+"img/t/14g/Beta-Hybrid_14g.png",
+"img/t/28g/Beta-Hybrid_28g.png",
+"img/t/General/Beta-Hybrid_General.png",
+"img/t/Flower/Beta-Hybrid_Flower.png",
+"img/t/Pre-Roll/Beta-Hybrid_Pre-Roll.png",
+"img/t/Infused/Beta-Hybrid_Infused.png",
+"img/t/Micro/Beta-Hybrid_Micro.png"
+]
+},
+"Beta Indica": {
+"type": "Indica",
+"beta": true,
+"hash": "f65f982d83a15345",
+"files": [
+"img/t/3.5g/Beta-Indica_3.5g.png",
+"img/t/7g/Beta-Indica_7g.png",
+"img/t/14g/Beta-Indica_14g.png",
+"img/t/28g/Beta-Indica_28g.png",
+"img/t/General/Beta-Indica_General.png",
+"img/t/Flower/Beta-Indica_Flower.png",
+"img/t/Pre-Roll/Beta-Indica_Pre-Roll.png",
+"img/t/Infused/Beta-Indica_Infused.png",
+"img/t/Micro/Beta-Indica_Micro.png"
+]
+},
+"Beta Sativa": {
+"type": "Sativa",
+"beta": true,
+"hash": "22350aacc9b3fb2d",
+"files": [
+"img/t/3.5g/Beta-Sativa_3.5g.png",
+"img/t/7g/Beta-Sativa_7g.png",
+"img/t/14g/Beta-Sativa_14g.png",
+"img/t/28g/Beta-Sativa_28g.png",
+"img/t/General/Beta-Sativa_General.png",
+"img/t/Flower/Beta-Sativa_Flower.png",
+"img/t/Pre-Roll/Beta-Sativa_Pre-Roll.png",
+"img/t/Infused/Beta-Sativa_Infused.png",
+"img/t/Micro/Beta-Sativa_Micro.png"
+]
+}
+},
+"files": [
+{
+"path": "img/t/3.5g/Hella-Jelly_3.5g.png",
+"version": "3.5g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/7g/Hella-Jelly_7g.png",
+"version": "7g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/14g/Hella-Jelly_14g.png",
+"version": "14g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/28g/Hella-Jelly_28g.png",
+"version": "28g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/General/Hella-Jelly_General.png",
+"version": "General",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Flower/Hella-Jelly_Flower.png",
+"version": "Flower",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Pre-Roll/Hella-Jelly_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Infused/Hella-Jelly_Infused.png",
+"version": "Infused",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Micro/Hella-Jelly_Micro.png",
+"version": "Micro",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/3.5g/Pure-Thai_3.5g.png",
+"version": "3.5g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/7g/Pure-Thai_7g.png",
+"version": "7g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/14g/Pure-Thai_14g.png",
+"version": "14g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/28g/Pure-Thai_28g.png",
+"version": "28g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/General/Pure-Thai_General.png",
+"version": "General",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Flower/Pure-Thai_Flower.png",
+"version": "Flower",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Pre-Roll/Pure-Thai_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Infused/Pure-Thai_Infused.png",
+"version": "Infused",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Micro/Pure-Thai_Micro.png",
+"version": "Micro",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/3.5g/Sour-Melon_3.5g.png",
+"version": "3.5g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/7g/Sour-Melon_7g.png",
+"version": "7g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/14g/Sour-Melon_14g.png",
+"version": "14g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/28g/Sour-Melon_28g.png",
+"version": "28g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/General/Sour-Melon_General.png",
+"version": "General",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Flower/Sour-Melon_Flower.png",
+"version": "Flower",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Pre-Roll/Sour-Melon_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Infused/Sour-Melon_Infused.png",
+"version": "Infused",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Micro/Sour-Melon_Micro.png",
+"version": "Micro",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/3.5g/Blue-Dream_3.5g.png",
+"version": "3.5g",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/7g/Blue-Dream_7g.png",
+"version": "7g",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/14g/Blue-Dream_14g.png",
+"version": "14g",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/28g/Blue-Dream_28g.png",
+"version": "28g",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/General/Blue-Dream_General.png",
+"version": "General",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/Flower/Blue-Dream_Flower.png",
+"version": "Flower",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/Pre-Roll/Blue-Dream_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/Infused/Blue-Dream_Infused.png",
+"version": "Infused",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/Micro/Blue-Dream_Micro.png",
+"version": "Micro",
+"hash": "7b40b49f324242da"
+},
+{
+"path": "img/t/3.5g/Blueberry-Haze_3.5g.png",
+"version": "3.5g",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/7g/Blueberry-Haze_7g.png",
+"version": "7g",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/14g/Blueberry-Haze_14g.png",
+"version": "14g",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/28g/Blueberry-Haze_28g.png",
+"version": "28g",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/General/Blueberry-Haze_General.png",
+"version": "General",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/Flower/Blueberry-Haze_Flower.png",
+"version": "Flower",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/Pre-Roll/Blueberry-Haze_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/Infused/Blueberry-Haze_Infused.png",
+"version": "Infused",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/Micro/Blueberry-Haze_Micro.png",
+"version": "Micro",
+"hash": "6fad3de65fa26577"
+},
+{
+"path": "img/t/3.5g/Cherry-Concussion_3.5g.png",
+"version": "3.5g",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/7g/Cherry-Concussion_7g.png",
+"version": "7g",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/14g/Cherry-Concussion_14g.png",
+"version": "14g",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/28g/Cherry-Concussion_28g.png",
+"version": "28g",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/General/Cherry-Concussion_General.png",
+"version": "General",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/Flower/Cherry-Concussion_Flower.png",
+"version": "Flower",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/Pre-Roll/Cherry-Concussion_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/Infused/Cherry-Concussion_Infused.png",
+"version": "Infused",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/Micro/Cherry-Concussion_Micro.png",
+"version": "Micro",
+"hash": "283cabe660c887bb"
+},
+{
+"path": "img/t/3.5g/Chocolate-Bars_3.5g.png",
+"version": "3.5g",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/7g/Chocolate-Bars_7g.png",
+"version": "7g",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/14g/Chocolate-Bars_14g.png",
+"version": "14g",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/28g/Chocolate-Bars_28g.png",
+"version": "28g",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/General/Chocolate-Bars_General.png",
+"version": "General",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/Flower/Chocolate-Bars_Flower.png",
+"version": "Flower",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/Pre-Roll/Chocolate-Bars_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/Infused/Chocolate-Bars_Infused.png",
+"version": "Infused",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/Micro/Chocolate-Bars_Micro.png",
+"version": "Micro",
+"hash": "1e4fdb0307c0d28e"
+},
+{
+"path": "img/t/3.5g/Colonel-Crunch_3.5g.png",
+"version": "3.5g",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/7g/Colonel-Crunch_7g.png",
+"version": "7g",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/14g/Colonel-Crunch_14g.png",
+"version": "14g",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/28g/Colonel-Crunch_28g.png",
+"version": "28g",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/General/Colonel-Crunch_General.png",
+"version": "General",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/Flower/Colonel-Crunch_Flower.png",
+"version": "Flower",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/Pre-Roll/Colonel-Crunch_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/Infused/Colonel-Crunch_Infused.png",
+"version": "Infused",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/Micro/Colonel-Crunch_Micro.png",
+"version": "Micro",
+"hash": "de8508fb1327fbb5"
+},
+{
+"path": "img/t/3.5g/Crumbled-Lime_3.5g.png",
+"version": "3.5g",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/7g/Crumbled-Lime_7g.png",
+"version": "7g",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/14g/Crumbled-Lime_14g.png",
+"version": "14g",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/28g/Crumbled-Lime_28g.png",
+"version": "28g",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/General/Crumbled-Lime_General.png",
+"version": "General",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/Flower/Crumbled-Lime_Flower.png",
+"version": "Flower",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/Pre-Roll/Crumbled-Lime_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/Infused/Crumbled-Lime_Infused.png",
+"version": "Infused",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/Micro/Crumbled-Lime_Micro.png",
+"version": "Micro",
+"hash": "9848154f12b315fb"
+},
+{
+"path": "img/t/3.5g/Crunch-Berries_3.5g.png",
+"version": "3.5g",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/7g/Crunch-Berries_7g.png",
+"version": "7g",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/14g/Crunch-Berries_14g.png",
+"version": "14g",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/28g/Crunch-Berries_28g.png",
+"version": "28g",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/General/Crunch-Berries_General.png",
+"version": "General",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/Flower/Crunch-Berries_Flower.png",
+"version": "Flower",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/Pre-Roll/Crunch-Berries_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/Infused/Crunch-Berries_Infused.png",
+"version": "Infused",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/Micro/Crunch-Berries_Micro.png",
+"version": "Micro",
+"hash": "e502894a3af80c9b"
+},
+{
+"path": "img/t/3.5g/Dosi-Pop_3.5g.png",
+"version": "3.5g",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/7g/Dosi-Pop_7g.png",
+"version": "7g",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/14g/Dosi-Pop_14g.png",
+"version": "14g",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/28g/Dosi-Pop_28g.png",
+"version": "28g",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/General/Dosi-Pop_General.png",
+"version": "General",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/Flower/Dosi-Pop_Flower.png",
+"version": "Flower",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/Pre-Roll/Dosi-Pop_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/Infused/Dosi-Pop_Infused.png",
+"version": "Infused",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/Micro/Dosi-Pop_Micro.png",
+"version": "Micro",
+"hash": "87ea9dbf9d8d4377"
+},
+{
+"path": "img/t/3.5g/GMO_3.5g.png",
+"version": "3.5g",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/7g/GMO_7g.png",
+"version": "7g",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/14g/GMO_14g.png",
+"version": "14g",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/28g/GMO_28g.png",
+"version": "28g",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/General/GMO_General.png",
+"version": "General",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/Flower/GMO_Flower.png",
+"version": "Flower",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/Pre-Roll/GMO_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/Infused/GMO_Infused.png",
+"version": "Infused",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/Micro/GMO_Micro.png",
+"version": "Micro",
+"hash": "b7a1bdc5bb0bb7ec"
+},
+{
+"path": "img/t/3.5g/Grape-Cake_3.5g.png",
+"version": "3.5g",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/7g/Grape-Cake_7g.png",
+"version": "7g",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/14g/Grape-Cake_14g.png",
+"version": "14g",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/28g/Grape-Cake_28g.png",
+"version": "28g",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/General/Grape-Cake_General.png",
+"version": "General",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/Flower/Grape-Cake_Flower.png",
+"version": "Flower",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/Pre-Roll/Grape-Cake_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/Infused/Grape-Cake_Infused.png",
+"version": "Infused",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/Micro/Grape-Cake_Micro.png",
+"version": "Micro",
+"hash": "4be9586b73604e0f"
+},
+{
+"path": "img/t/3.5g/Grape-Pie_3.5g.png",
+"version": "3.5g",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/7g/Grape-Pie_7g.png",
+"version": "7g",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/14g/Grape-Pie_14g.png",
+"version": "14g",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/28g/Grape-Pie_28g.png",
+"version": "28g",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/General/Grape-Pie_General.png",
+"version": "General",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/Flower/Grape-Pie_Flower.png",
+"version": "Flower",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/Pre-Roll/Grape-Pie_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/Infused/Grape-Pie_Infused.png",
+"version": "Infused",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/Micro/Grape-Pie_Micro.png",
+"version": "Micro",
+"hash": "81ad6a3694a03297"
+},
+{
+"path": "img/t/3.5g/Jungle-Fruit_3.5g.png",
+"version": "3.5g",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/7g/Jungle-Fruit_7g.png",
+"version": "7g",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/14g/Jungle-Fruit_14g.png",
+"version": "14g",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/28g/Jungle-Fruit_28g.png",
+"version": "28g",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/General/Jungle-Fruit_General.png",
+"version": "General",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/Flower/Jungle-Fruit_Flower.png",
+"version": "Flower",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/Pre-Roll/Jungle-Fruit_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/Infused/Jungle-Fruit_Infused.png",
+"version": "Infused",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/Micro/Jungle-Fruit_Micro.png",
+"version": "Micro",
+"hash": "325ac0724b001e13"
+},
+{
+"path": "img/t/3.5g/Kitchen-Sink_3.5g.png",
+"version": "3.5g",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/7g/Kitchen-Sink_7g.png",
+"version": "7g",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/14g/Kitchen-Sink_14g.png",
+"version": "14g",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/28g/Kitchen-Sink_28g.png",
+"version": "28g",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/General/Kitchen-Sink_General.png",
+"version": "General",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/Flower/Kitchen-Sink_Flower.png",
+"version": "Flower",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/Pre-Roll/Kitchen-Sink_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/Infused/Kitchen-Sink_Infused.png",
+"version": "Infused",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/Micro/Kitchen-Sink_Micro.png",
+"version": "Micro",
+"hash": "285f3b8563a9c125"
+},
+{
+"path": "img/t/3.5g/Kush-Cream-Cake_3.5g.png",
+"version": "3.5g",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/7g/Kush-Cream-Cake_7g.png",
+"version": "7g",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/14g/Kush-Cream-Cake_14g.png",
+"version": "14g",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/28g/Kush-Cream-Cake_28g.png",
+"version": "28g",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/General/Kush-Cream-Cake_General.png",
+"version": "General",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/Flower/Kush-Cream-Cake_Flower.png",
+"version": "Flower",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/Pre-Roll/Kush-Cream-Cake_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/Infused/Kush-Cream-Cake_Infused.png",
+"version": "Infused",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/Micro/Kush-Cream-Cake_Micro.png",
+"version": "Micro",
+"hash": "26b9b1608b2014f3"
+},
+{
+"path": "img/t/3.5g/Kush-Mints_3.5g.png",
+"version": "3.5g",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/7g/Kush-Mints_7g.png",
+"version": "7g",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/14g/Kush-Mints_14g.png",
+"version": "14g",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/28g/Kush-Mints_28g.png",
+"version": "28g",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/General/Kush-Mints_General.png",
+"version": "General",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/Flower/Kush-Mints_Flower.png",
+"version": "Flower",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/Pre-Roll/Kush-Mints_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/Infused/Kush-Mints_Infused.png",
+"version": "Infused",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/Micro/Kush-Mints_Micro.png",
+"version": "Micro",
+"hash": "1d528f94806c8ff7"
+},
+{
+"path": "img/t/3.5g/LA-Pop-Rockz_3.5g.png",
+"version": "3.5g",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/7g/LA-Pop-Rockz_7g.png",
+"version": "7g",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/14g/LA-Pop-Rockz_14g.png",
+"version": "14g",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/28g/LA-Pop-Rockz_28g.png",
+"version": "28g",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/General/LA-Pop-Rockz_General.png",
+"version": "General",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/Flower/LA-Pop-Rockz_Flower.png",
+"version": "Flower",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/Pre-Roll/LA-Pop-Rockz_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/Infused/LA-Pop-Rockz_Infused.png",
+"version": "Infused",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/Micro/LA-Pop-Rockz_Micro.png",
+"version": "Micro",
+"hash": "a3f5cf356770eb21"
+},
+{
+"path": "img/t/3.5g/LA-Wedding-Pop_3.5g.png",
+"version": "3.5g",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/7g/LA-Wedding-Pop_7g.png",
+"version": "7g",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/14g/LA-Wedding-Pop_14g.png",
+"version": "14g",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/28g/LA-Wedding-Pop_28g.png",
+"version": "28g",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/General/LA-Wedding-Pop_General.png",
+"version": "General",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/Flower/LA-Wedding-Pop_Flower.png",
+"version": "Flower",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/Pre-Roll/LA-Wedding-Pop_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/Infused/LA-Wedding-Pop_Infused.png",
+"version": "Infused",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/Micro/LA-Wedding-Pop_Micro.png",
+"version": "Micro",
+"hash": "60cb0ca81bfd5dc5"
+},
+{
+"path": "img/t/3.5g/Miracle-Fruit_3.5g.png",
+"version": "3.5g",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/7g/Miracle-Fruit_7g.png",
+"version": "7g",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/14g/Miracle-Fruit_14g.png",
+"version": "14g",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/28g/Miracle-Fruit_28g.png",
+"version": "28g",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/General/Miracle-Fruit_General.png",
+"version": "General",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/Flower/Miracle-Fruit_Flower.png",
+"version": "Flower",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/Pre-Roll/Miracle-Fruit_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/Infused/Miracle-Fruit_Infused.png",
+"version": "Infused",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/Micro/Miracle-Fruit_Micro.png",
+"version": "Micro",
+"hash": "22c61188a76d2d04"
+},
+{
+"path": "img/t/3.5g/Orange-Cookies_3.5g.png",
+"version": "3.5g",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/7g/Orange-Cookies_7g.png",
+"version": "7g",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/14g/Orange-Cookies_14g.png",
+"version": "14g",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/28g/Orange-Cookies_28g.png",
+"version": "28g",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/General/Orange-Cookies_General.png",
+"version": "General",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/Flower/Orange-Cookies_Flower.png",
+"version": "Flower",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/Pre-Roll/Orange-Cookies_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/Infused/Orange-Cookies_Infused.png",
+"version": "Infused",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/Micro/Orange-Cookies_Micro.png",
+"version": "Micro",
+"hash": "1a619181a18798c3"
+},
+{
+"path": "img/t/3.5g/Raspberry-Dosido_3.5g.png",
+"version": "3.5g",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/7g/Raspberry-Dosido_7g.png",
+"version": "7g",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/14g/Raspberry-Dosido_14g.png",
+"version": "14g",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/28g/Raspberry-Dosido_28g.png",
+"version": "28g",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/General/Raspberry-Dosido_General.png",
+"version": "General",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/Flower/Raspberry-Dosido_Flower.png",
+"version": "Flower",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/Pre-Roll/Raspberry-Dosido_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/Infused/Raspberry-Dosido_Infused.png",
+"version": "Infused",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/Micro/Raspberry-Dosido_Micro.png",
+"version": "Micro",
+"hash": "10b48dbd30455ae9"
+},
+{
+"path": "img/t/3.5g/Shipera-Sour_3.5g.png",
+"version": "3.5g",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/7g/Shipera-Sour_7g.png",
+"version": "7g",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/14g/Shipera-Sour_14g.png",
+"version": "14g",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/28g/Shipera-Sour_28g.png",
+"version": "28g",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/General/Shipera-Sour_General.png",
+"version": "General",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/Flower/Shipera-Sour_Flower.png",
+"version": "Flower",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/Pre-Roll/Shipera-Sour_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/Infused/Shipera-Sour_Infused.png",
+"version": "Infused",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/Micro/Shipera-Sour_Micro.png",
+"version": "Micro",
+"hash": "590a637bf1c2d93c"
+},
+{
+"path": "img/t/3.5g/Sour-Diesel_3.5g.png",
+"version": "3.5g",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/7g/Sour-Diesel_7g.png",
+"version": "7g",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/14g/Sour-Diesel_14g.png",
+"version": "14g",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/28g/Sour-Diesel_28g.png",
+"version": "28g",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/General/Sour-Diesel_General.png",
+"version": "General",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/Flower/Sour-Diesel_Flower.png",
+"version": "Flower",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/Pre-Roll/Sour-Diesel_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/Infused/Sour-Diesel_Infused.png",
+"version": "Infused",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/Micro/Sour-Diesel_Micro.png",
+"version": "Micro",
+"hash": "60a0ac5f936f2683"
+},
+{
+"path": "img/t/3.5g/Tropicanna-Garlic_3.5g.png",
+"version": "3.5g",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/7g/Tropicanna-Garlic_7g.png",
+"version": "7g",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/14g/Tropicanna-Garlic_14g.png",
+"version": "14g",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/28g/Tropicanna-Garlic_28g.png",
+"version": "28g",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/General/Tropicanna-Garlic_General.png",
+"version": "General",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/Flower/Tropicanna-Garlic_Flower.png",
+"version": "Flower",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/Pre-Roll/Tropicanna-Garlic_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/Infused/Tropicanna-Garlic_Infused.png",
+"version": "Infused",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/Micro/Tropicanna-Garlic_Micro.png",
+"version": "Micro",
+"hash": "ef47e4bdd4b1d7e9"
+},
+{
+"path": "img/t/3.5g/Wedding-Cake_3.5g.png",
+"version": "3.5g",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/7g/Wedding-Cake_7g.png",
+"version": "7g",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/14g/Wedding-Cake_14g.png",
+"version": "14g",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/28g/Wedding-Cake_28g.png",
+"version": "28g",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/General/Wedding-Cake_General.png",
+"version": "General",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/Flower/Wedding-Cake_Flower.png",
+"version": "Flower",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/Pre-Roll/Wedding-Cake_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/Infused/Wedding-Cake_Infused.png",
+"version": "Infused",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/Micro/Wedding-Cake_Micro.png",
+"version": "Micro",
+"hash": "a6de045e143977c4"
+},
+{
+"path": "img/t/3.5g/White-OG_3.5g.png",
+"version": "3.5g",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/7g/White-OG_7g.png",
+"version": "7g",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/14g/White-OG_14g.png",
+"version": "14g",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/28g/White-OG_28g.png",
+"version": "28g",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/General/White-OG_General.png",
+"version": "General",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/Flower/White-OG_Flower.png",
+"version": "Flower",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/Pre-Roll/White-OG_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/Infused/White-OG_Infused.png",
+"version": "Infused",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/Micro/White-OG_Micro.png",
+"version": "Micro",
+"hash": "70033de9a541a735"
+},
+{
+"path": "img/t/3.5g/Beta-Hybrid_3.5g.png",
+"version": "3.5g",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/7g/Beta-Hybrid_7g.png",
+"version": "7g",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/14g/Beta-Hybrid_14g.png",
+"version": "14g",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/28g/Beta-Hybrid_28g.png",
+"version": "28g",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/General/Beta-Hybrid_General.png",
+"version": "General",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/Flower/Beta-Hybrid_Flower.png",
+"version": "Flower",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/Pre-Roll/Beta-Hybrid_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/Infused/Beta-Hybrid_Infused.png",
+"version": "Infused",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/Micro/Beta-Hybrid_Micro.png",
+"version": "Micro",
+"hash": "19809f09465771a4"
+},
+{
+"path": "img/t/3.5g/Beta-Indica_3.5g.png",
+"version": "3.5g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/7g/Beta-Indica_7g.png",
+"version": "7g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/14g/Beta-Indica_14g.png",
+"version": "14g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/28g/Beta-Indica_28g.png",
+"version": "28g",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/General/Beta-Indica_General.png",
+"version": "General",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Flower/Beta-Indica_Flower.png",
+"version": "Flower",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Pre-Roll/Beta-Indica_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Infused/Beta-Indica_Infused.png",
+"version": "Infused",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/Micro/Beta-Indica_Micro.png",
+"version": "Micro",
+"hash": "f65f982d83a15345"
+},
+{
+"path": "img/t/3.5g/Beta-Sativa_3.5g.png",
+"version": "3.5g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/7g/Beta-Sativa_7g.png",
+"version": "7g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/14g/Beta-Sativa_14g.png",
+"version": "14g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/28g/Beta-Sativa_28g.png",
+"version": "28g",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/General/Beta-Sativa_General.png",
+"version": "General",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Flower/Beta-Sativa_Flower.png",
+"version": "Flower",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Pre-Roll/Beta-Sativa_Pre-Roll.png",
+"version": "Pre-Roll",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Infused/Beta-Sativa_Infused.png",
+"version": "Infused",
+"hash": "22350aacc9b3fb2d"
+},
+{
+"path": "img/t/Micro/Beta-Sativa_Micro.png",
+"version": "Micro",
+"hash": "22350aacc9b3fb2d"
+}
+]
+}
