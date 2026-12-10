@@ -1,0 +1,549 @@
+{
+ "strains": {
+  "Apricot Moonshine": {
+   "type": "",
+   "beta": false,
+   "art": "663b3b1f3e58dbfeade992f65319bca0",
+   "file": "ApricotMoonshine_StrainArt.jpg"
+  },
+  "Berry Froyo": {
+   "type": "",
+   "beta": false,
+   "art": "5e6acbdb6faeb236caea9bac1d29674d",
+   "file": "BerryFroyo_StrainArt.jpg"
+  },
+  "Birthday Cake": {
+   "type": "",
+   "beta": false,
+   "art": "6f55acdee0b170d4c5094353579fe31b",
+   "file": "BirthdayCake_StrainArt.jpg"
+  },
+  "Blackberry Kush": {
+   "type": "",
+   "beta": false,
+   "art": "9f5ba773744a7119ec9e5a29fe616973",
+   "file": "BlackberryKush_StrainArt.jpg"
+  },
+  "Blue Razzay": {
+   "type": "",
+   "beta": false,
+   "art": "c95cceec4c3273d53f7c185307157354",
+   "file": "BlueRazzay_StrainArt.jpg"
+  },
+  "Blue Razzay 3": {
+   "type": "",
+   "beta": false,
+   "art": "acbed7f00b9410dc561b56f3c0f6192a",
+   "file": "Blue-Razzay_3.5g.png"
+  },
+  "Bubba Smash": {
+   "type": "",
+   "beta": false,
+   "art": "b802fbebdd4e58130ac6a4d0281d587c",
+   "file": "BubbaSmash_StrainArt.jpg"
+  },
+  "Candy Chrome": {
+   "type": "",
+   "beta": false,
+   "art": "e852b70a46c9aba1c5ecd6a8512ee03a",
+   "file": "CandyChrome_StrainArt.jpg"
+  },
+  "Do-Si-Dos": {
+   "type": "",
+   "beta": false,
+   "art": "405f90b2db715f3a9cd0ef17e500210d",
+   "file": "Do-Si-Dos_StrainArt.jpg"
+  },
+  "Double Up Mints": {
+   "type": "",
+   "beta": false,
+   "art": "626323a1d19da95eb1f21d28b8e96003",
+   "file": "DoubleUpMints_StrainArt.jpg"
+  },
+  "Garlic Drip": {
+   "type": "",
+   "beta": false,
+   "art": "a60e9200de0ec1455d6dc78ab440cf1a",
+   "file": "GarlicDrip_StrainArt.jpg"
+  },
+  "Gelato": {
+   "type": "",
+   "beta": false
+  },
+  "Gelato Mints": {
+   "type": "",
+   "beta": false,
+   "art": "1479deb473ec2b10d6377dfc3feceb51",
+   "file": "GelatoMint_StrainArt.jpeg"
+  },
+  "Honey Biscuit": {
+   "type": "",
+   "beta": false,
+   "art": "f2b4c30c1a77006ab3863373696eede1",
+   "file": "HoneyBiscuit_StrainArt.jpg"
+  },
+  "Icicles": {
+   "type": "",
+   "beta": false,
+   "art": "5a17fcc9ddcf032f3f27b8f703474777",
+   "file": "Icicles-v2_StrainArt.jpg"
+  },
+  "Liberty Haze": {
+   "type": "",
+   "beta": false,
+   "art": "0f8545a9c6afe7c8b35f496e0e2e830b",
+   "file": "LibertyHaze_StrainArt.jpg"
+  },
+  "Lip Smacker": {
+   "type": "",
+   "beta": false
+  },
+  "Mitten Cake Batter": {
+   "type": "",
+   "beta": false
+  },
+  "Nila Waffer": {
+   "type": "",
+   "beta": false
+  },
+  "Party Foul": {
+   "type": "",
+   "beta": false,
+   "art": "bccf35dbe33e49d2630291fd7d255d4a",
+   "file": "PartyFoul_StrainArt.jpg"
+  },
+  "Sour Power OG": {
+   "type": "",
+   "beta": false
+  },
+  "Space Cream": {
+   "type": "",
+   "beta": false,
+   "art": "208b3bb1bf87830d2e8c80600ab06ee6",
+   "file": "SpaceCream_StrainArt.jpg"
+  },
+  "Sundae Driver": {
+   "type": "",
+   "beta": false,
+   "art": "49d42630a6719846b0a9f394ab7dc2b5",
+   "file": "SundaeDriver_StrainArt.jpg"
+  },
+  "Sunset Gushers": {
+   "type": "",
+   "beta": false,
+   "art": "6fd21ef40388a2b099ad9d5a3ccc5ed6",
+   "file": "SunsetGushers_StrainArt.jpg"
+  },
+  "Tropic Heat": {
+   "type": "",
+   "beta": false,
+   "art": "75ea99fa60a9fee0ece84b627c951b4e",
+   "file": "TropicHeat_StrainArt.jpg"
+  },
+  "Truffle Butter": {
+   "type": "",
+   "beta": false,
+   "art": "26986f3a1f5a504a1a8f96c7034a822d",
+   "file": "TruffleButter-StrainArt.jpg"
+  },
+  "Truffle Pig": {
+   "type": "",
+   "beta": false,
+   "art": "166042e392fc42ee45db43e06d0f9f40",
+   "file": "TrufflePig_StrainArt.jpg"
+  },
+  "White Wedding": {
+   "type": "",
+   "beta": false
+  },
+  "Yuck Mouth": {
+   "type": "",
+   "beta": false,
+   "art": "1d23e39d9648dfd41ba8f088d3d9d0fc",
+   "file": "YuckMouth_StrainArt.jpg"
+  },
+  "8 Mile Citrus 1": {
+   "type": "",
+   "beta": false
+  },
+  "8 Mile Citrus 2": {
+   "type": "",
+   "beta": false
+  },
+  "Hella Jelly": {
+   "type": "Sativa",
+   "beta": true
+  },
+  "Jelly Donutz 1": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Donutz 3": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Donutz 4": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Donutz 5": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Donutz 6": {
+   "type": "",
+   "beta": false
+  },
+  "Pure Thai": {
+   "type": "Sativa",
+   "beta": true
+  },
+  "Blue Razzay 1": {
+   "type": "",
+   "beta": false
+  },
+  "Blueberry Muffin 1": {
+   "type": "",
+   "beta": false
+  },
+  "Blueberry Muffin 2": {
+   "type": "",
+   "beta": false
+  },
+  "Blueberry Muffin 3": {
+   "type": "",
+   "beta": false
+  },
+  "Blueberry Muffin 4": {
+   "type": "",
+   "beta": false
+  },
+  "Buckin Runtz": {
+   "type": "",
+   "beta": false
+  },
+  "Cannaradosi": {
+   "type": "",
+   "beta": false
+  },
+  "Chem 91 X Pure Thai X Face Off #4": {
+   "type": "",
+   "beta": false
+  },
+  "Chem 91 X Pure Thai X Face Off #4 1": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 1": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 2": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 3": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 4": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 5": {
+   "type": "",
+   "beta": false
+  },
+  "Chemnesia 6": {
+   "type": "",
+   "beta": false
+  },
+  "Cherlato 1": {
+   "type": "",
+   "beta": false
+  },
+  "Cherlato 2": {
+   "type": "",
+   "beta": false
+  },
+  "Devils Drip": {
+   "type": "",
+   "beta": false
+  },
+  "Durban Julep": {
+   "type": "",
+   "beta": false
+  },
+  "Frost Bite": {
+   "type": "",
+   "beta": false
+  },
+  "Grape MTN": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Belly": {
+   "type": "",
+   "beta": false
+  },
+  "Jelly Donutz 2": {
+   "type": "",
+   "beta": false
+  },
+  "Krazy Runtz": {
+   "type": "",
+   "beta": false
+  },
+  "Monkey Business": {
+   "type": "",
+   "beta": false
+  },
+  "Nut Butter": {
+   "type": "",
+   "beta": false
+  },
+  "Orange Creampop": {
+   "type": "",
+   "beta": false
+  },
+  "Orange Mints": {
+   "type": "",
+   "beta": false
+  },
+  "Papaya": {
+   "type": "",
+   "beta": false
+  },
+  "Puff Puff": {
+   "type": "",
+   "beta": false
+  },
+  "Red Pop": {
+   "type": "",
+   "beta": false
+  },
+  "Roxanne": {
+   "type": "",
+   "beta": false
+  },
+  "Scotch Hoe": {
+   "type": "",
+   "beta": false
+  },
+  "SinMint Sorbet": {
+   "type": "",
+   "beta": false
+  },
+  "Sour Melon": {
+   "type": "Indica",
+   "beta": true
+  },
+  "Source Haze 1": {
+   "type": "",
+   "beta": false
+  },
+  "Source Haze 2": {
+   "type": "",
+   "beta": false
+  },
+  "Source Haze 3": {
+   "type": "",
+   "beta": false
+  },
+  "Source Haze 4": {
+   "type": "",
+   "beta": false
+  },
+  "Starmints": {
+   "type": "",
+   "beta": false
+  },
+  "Strawberry Truffle": {
+   "type": "",
+   "beta": false
+  },
+  "Super Silver Haze": {
+   "type": "",
+   "beta": false
+  },
+  "The Source Haze": {
+   "type": "",
+   "beta": false
+  },
+  "Acai Gelato": {
+   "type": "",
+   "beta": false
+  },
+  "Black DOG": {
+   "type": "",
+   "beta": false
+  },
+  "Blue Dream": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Blueberry Haze": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Cherry Concussion": {
+   "type": "Indica",
+   "beta": true
+  },
+  "Chocolate Bars": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Collision Kush": {
+   "type": "",
+   "beta": false
+  },
+  "Colonel Crunch": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Crumbled Lime": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Crunch Berries": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Dosi Pop": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Fresh Powder": {
+   "type": "",
+   "beta": false
+  },
+  "Gingerbread Man": {
+   "type": "",
+   "beta": false
+  },
+  "GMO": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Grape Cake": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Grape Pie": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Ice Cream Cake": {
+   "type": "",
+   "beta": false
+  },
+  "Jungle Fruit": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Kitchen Sink": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Kush Cream Cake": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Kush Mints": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "LA Pop Rockz": {
+   "type": "Indica",
+   "beta": false
+  },
+  "LA Wedding Pop": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Maitai Gushers": {
+   "type": "",
+   "beta": false
+  },
+  "Milk & Cookies": {
+   "type": "",
+   "beta": false
+  },
+  "Mint Smash": {
+   "type": "",
+   "beta": false
+  },
+  "Miracle Fruit": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "MK Ultra": {
+   "type": "",
+   "beta": false
+  },
+  "Orange Cookies": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Orange Kush Mints": {
+   "type": "",
+   "beta": false
+  },
+  "Papaya Cake": {
+   "type": "",
+   "beta": false
+  },
+  "Raspberry Dosido": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Scoops": {
+   "type": "",
+   "beta": false
+  },
+  "Shipera Sour": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "Sour Diesel": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Strawberries & Cream": {
+   "type": "",
+   "beta": false
+  },
+  "Tropicanna Garlic": {
+   "type": "Sativa",
+   "beta": false
+  },
+  "Tropicanna Haze": {
+   "type": "",
+   "beta": false
+  },
+  "Ultra Sour Chem": {
+   "type": "",
+   "beta": false
+  },
+  "Wedding Cake": {
+   "type": "Hybrid",
+   "beta": false
+  },
+  "White OG": {
+   "type": "Indica",
+   "beta": false
+  },
+  "Yeti Glue": {
+   "type": "",
+   "beta": false,
+   "art": "c9fde8e47a3e03f21c7c08b099d5734f",
+   "file": "Yeti-Glue_3.5g.png"
+  },
+  "Zaitai": {
+   "type": "",
+   "beta": false
+  }
+ },
+ "updated": "2026-12-10T21:22:45.424Z"
+}
