@@ -266,7 +266,7 @@
   function byType(w, act, v) {
     var col = function (label, list) {
       return '<div class="rbp-bytype"><div class="rbp-mono">' + label + '</div><ul>' +
-        list.map(function (x) { return '<li>' + esc(x.n) + betaTag(x) + '</li>'; }).join('') + '</ul></div>';
+        list.map(function (x) { return '<li>' + esc(x.n) + '</li>'; })   // Dec 10: no Beta tag in the week summary (the open week shows the β tile).join('') + '</ul></div>';
     };
     var cols = '';
     // v = what the filters leave showing (signed in); without it, list everything

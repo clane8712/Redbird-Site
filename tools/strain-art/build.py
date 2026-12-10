@@ -165,7 +165,7 @@ def build_thumbs(manifest, img, ext):
             if art is None: art = crop_art(art_path)
             jobs.append((path, tile_svg(t, 'General', art)))
     for t in TYPES:
-        path = f'img/t/any/{t}/_Redbird.png'
+        path = f'img/t/any/{t}/Plain-Redbird.png'
         vh[path] = hashlib.sha1((TEMPLATE + 'plain' + t + sha(p('img', 'wordmark-red.svg'))).encode()).hexdigest()[:16]
         plain[t] = path
         if oldvh.get(path) != vh[path] or not os.path.exists(p(path)):
