@@ -64,6 +64,25 @@
   function plural(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
   // Nov 19: Beta Bud strains (new genetics in small runs) get a small red tag, same as on the website
   function betaTag(x) { return x && x.b ? '<span class="rbp-beta">Beta Bud</span>' : ''; }
+  // Dec 10: strain tiles (type colour band, β for Beta; the same tiles as Cultivera), built by the website on its own.
+  // A strain with a tile shows the tile instead of the type pill and Beta tag; one without keeps the pills.
+  var THUMBS = {};
+  function thumbOf(x) {
+    if (!x) return '';
+    var t = String(x.t || ''), T = t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
+    var own = THUMBS[x.n];
+    if (own && (!t || own.t.toLowerCase() === t.toLowerCase())) return own.u;   // never show a tile whose colour disagrees with the menu's type
+    return (x.b && THUMBS['Beta ' + T] && THUMBS['Beta ' + T].u) || '';
+  }
+  function tile(x, cls) { var u = thumbOf(x); return u ? '<img class="rbp-tile' + (cls ? ' ' + cls : '') + '" src="' + u + '" alt="' + esc((x.b ? 'Beta ' : '') + (x.t || '')) + '" width="40" height="40">' : ''; }
+  function tags(x) { return thumbOf(x) ? '' : betaTag(x) + typePill(x.t); }
+  function loadThumbs() {
+    fetch('/img/t/index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.strains) return;
+      Object.keys(d.strains).forEach(function (n) { var f = (d.strains[n].files || []).filter(function (p) { return /\/General\//.test(p); })[0]; if (f) THUMBS[n] = { u: '/' + f, t: String(d.strains[n].type || '') }; });
+      render();
+    }).catch(function () {});
+  }
   function typePill(t) { var k = String(t || '').toLowerCase(); return /^(indica|sativa|hybrid)$/.test(k) ? '<span class="rbp-pill ' + k + '">' + esc(t) + '</span>' : ''; }
   function tag(status) { return status === 'confirmed' ? '<span class="rbp-tag conf">Confirmed</span>' : '<span class="rbp-tag proj">Projected</span>'; }
   // Nov 17: each shop's own prices come from the Portal (per store); fall back to the list price.
@@ -208,7 +227,7 @@
       if (phone()) {
         html += '<div class="rbp-mono rbp-sec">' + SEC_NAME[sec] + '</div>';
         g.list.forEach(function (s) {
-          html += '<div class="rbp-sc"><div class="rbp-sc-top"><div><span class="rbp-mono rbp-sc-kind">' + SEC_NAME[sec] + '</span><b>' + esc(s.n) + '</b>' + betaTag(s) + '</div>' + typePill(s.t) + '</div>' +
+          html += '<div class="rbp-sc"><div class="rbp-sc-top"><div class="rbp-sc-id">' + tile(s) + '<div><span class="rbp-mono rbp-sc-kind">' + SEC_NAME[sec] + '</span><b>' + esc(s.n) + '</b>' + (thumbOf(s) ? '' : betaTag(s)) + '</div></div>' + (thumbOf(s) ? '' : typePill(s.t)) + '</div>' +
             (locked
               ? '<div class="rbp-sizechips"><div>' + g.sizes.map(function (z) { return '<span>' + z.chip + '</span>'; }).join('') + '</div><button type="button" class="rbp-add" data-act="locked">+ Add</button></div>'
               : g.sizes.map(function (z) { return '<div class="rbp-sizerow"><span>' + z.lab + ' <i>· ' + money(priceOf(z)) + '</i></span>' + qctl(id, pid(w, s.n, z.k), z) + '</div>'; }).join('')) + '</div>';
@@ -222,7 +241,7 @@
         html += '<table class="rbp-table"><thead><tr><th class="rbp-mono">' + part[0] + '</th>' +
           zs.map(function (z) { return '<th>' + z.col + (locked ? '' : '<div class="rbp-per">' + money(priceOf(z)) + '/u</div>') + '</th>'; }).join('') + '</tr></thead><tbody>' +
           g.list.map(function (s) {
-            return '<tr><td><span class="rbp-name">' + esc(s.n) + '</span>' + betaTag(s) + typePill(s.t) + '</td>' +
+            return '<tr><td><div class="rbp-nm">' + tile(s) + '<div><span class="rbp-name">' + esc(s.n) + '</span>' + tags(s) + '</div></div></td>' +
               zs.map(function (z) { return '<td>' + qctl(id, pid(w, s.n, z.k), z, locked) + '</td>'; }).join('') + '</tr>';
           }).join('') + '</tbody></table>';
       });
@@ -424,7 +443,7 @@
             var rows = '';
             (w[z.sec] || []).forEach(function (st) {
               var p = pid(w, st.n, z.k), n = c[p]; if (!n) return;
-              rows += '<div class="rbp-ritem"><div class="rbp-ritem-name"><b>' + esc(st.n) + '</b>' + betaTag(st) + typePill(st.t) + '</div>' +
+              rows += '<div class="rbp-ritem"><div class="rbp-ritem-name">' + tile(st, 'sm') + '<div><b>' + esc(st.n) + '</b>' + tags(st) + '</div></div>' +
                 '<div class="rbp-ritem-ctl">' + qctl(id, p, z) + '<span class="rbp-line" data-line="' + p + '">' + cents(n * priceOf(z)) + '</span>' +
                 '<button type="button" class="rbp-trash" data-act="remove" data-w="' + id + '" data-p="' + p + '" aria-label="Remove ' + esc(st.n) + ' ' + z.name + '" title="Remove">' + TRASH + '</button></div></div>';
             });
@@ -879,6 +898,7 @@
     var acct = p.get('acct') || p.get('account') || '', email = (p.get('email') || '').trim().toLowerCase();
     var remembered = stored('rb_portal_email');
     render();
+    loadThumbs();
     if (p.get('r') && p.get('t')) { openReservation(p.get('r'), p.get('t')); return; }
     if (c) {
       api({ action: 'context', c: c }).then(function (r) {

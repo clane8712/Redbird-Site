@@ -215,7 +215,7 @@ html, .rbp-q, .rbp-q button, button { touch-action: manipulation; }
 .rbp-trash { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 8px; background: none; color: var(--mute); padding: 0; }
 .rbp-trash:hover { background: #FDECEF; color: var(--red); }
 .rbp-ritem:first-of-type { border-top: 0; }
-.rbp-ritem-name { min-width: 0; }
+.rbp-ritem-name { min-width: 0; display: flex; align-items: center; gap: 10px; }
 .rbp-ritem-name b { font-size: 15px; margin-right: 6px; }
 .rbp-ritem-name div { font-size: 13px; color: var(--mute); margin-top: 3px; }
 .rbp-ritem-ctl { display: flex; align-items: center; gap: 14px; margin-left: auto; }
@@ -339,3 +339,8 @@ html, .rbp-q, .rbp-q button, button { touch-action: manipulation; }
   .rbp-zhead { margin: 0 16px; }
   .rbp-ritem-sum .rbp-line { min-width: 76px; }
 }
+
+/* Dec 10: strain tiles beside names (type colour band, β for Beta) */
+.rbp-tile { display: block; flex: none; width: 40px; height: 40px; border-radius: 7px; }
+.rbp-tile.sm { width: 34px; height: 34px; border-radius: 6px; }
+.rbp-nm, .rbp-sc-id { display: flex; align-items: center; gap: 10px; min-width: 0; }
