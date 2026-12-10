@@ -89,6 +89,10 @@ def crop_art(path):
 LEAF = 'M0,-4 C1.2,-2 1.2,0 0,1.5 C-1.2,0 -1.2,-2 0,-4 Z M0,1.5 L0,3.2'
 
 
+def wordmark():
+    return 'data:image/svg+xml;base64,' + base64.b64encode(open(p('img', 'wordmark-red.svg'), 'rb').read()).decode()
+
+
 def tile_svg(type_, version, art):
     label, c, d = TYPES[type_]
     gen = version == 'General'
@@ -102,7 +106,9 @@ def tile_svg(type_, version, art):
                 f'<text x="109" y="{145 + fs * 0.36:.1f}" text-anchor="middle" font-family="M" font-weight="900" font-style="italic" font-size="{fs}" fill="#111"{tl}>{txt}</text>')
     leaves = ''.join(f'<path d="{LEAF}" transform="translate({a * 22 + (b % 2) * 11 + 8},{b * 22 + 10}) rotate({(a * 37 + b * 53) % 360})" fill="none" stroke="#000" stroke-width=".6" opacity=".07"/>'
                      for a in range(9) for b in range(9))
-    if art:
+    if art == 'PLAIN':                                     # no art yet: the Redbird wordmark in the box
+        inner = f'<image href="{wordmark()}" x="58" y="{70 if gen else 45}" width="100" height="40" preserveAspectRatio="xMidYMid meet"/>'
+    elif art:
         inner = f'<image href="{art}" x="51" y="15" width="114" height="{150 if gen else 90}" preserveAspectRatio="xMidYMid meet"/>'
     else:
         inner = (f'<text x="108" y="{122 if gen else 92}" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-style="oblique" '
@@ -138,9 +144,35 @@ def build_thumbs(manifest, img, ext):
             continue
         art = crop_art(art_path) if art_path else None
         for f in files: jobs.append((f['path'], tile_svg(e['type'], f['version'], art)))
+    # Dec 10: the portal and emails always show a tile, never a pill. So every strain with art also gets its General
+    # tile in all three type colours (used when the menu's type differs from the website's, or the website has none),
+    # and there's a plain tile per type for strains with no art yet. These stay on the website (not copied to Drive).
+    variants, plain, vh = {}, {}, {}
+    oldvh = old.get('variantHash') or {}
+    names = set(manifest['strains']) | {n for n, r in img.items() if r[1] == 'art'}
+    for name in sorted(names):
+        rec = img.get(name)
+        if not (rec and rec[1] == 'art'): continue
+        aid = rec[0].split('/')[-1]
+        art_path = p('img', aid + ext.get(aid, '.jpg'))
+        if not os.path.exists(art_path): continue
+        variants[name], art = {}, None
+        for t in TYPES:
+            path = f'img/t/any/{t}/{slug(name)}.png'
+            vh[path] = hashlib.sha1((TEMPLATE + 'any' + t + sha(art_path)).encode()).hexdigest()[:16]
+            variants[name][t] = path
+            if oldvh.get(path) == vh[path] and os.path.exists(p(path)): continue
+            if art is None: art = crop_art(art_path)
+            jobs.append((path, tile_svg(t, 'General', art)))
+    for t in TYPES:
+        path = f'img/t/any/{t}/_Redbird.png'
+        vh[path] = hashlib.sha1((TEMPLATE + 'plain' + t + sha(p('img', 'wordmark-red.svg'))).encode()).hexdigest()[:16]
+        plain[t] = path
+        if oldvh.get(path) != vh[path] or not os.path.exists(p(path)):
+            jobs.append((path, tile_svg(t, 'General', 'PLAIN')))
     if jobs:
         render(jobs)
-    out = {'template': TEMPLATE, 'strains': strains,
+    out = {'template': TEMPLATE, 'strains': strains, 'variants': variants, 'plain': plain, 'variantHash': vh,
            'files': [{'path': f, 'version': f.split('/')[2], 'hash': v['hash']} for v in strains.values() for f in v['files']]}
     os.makedirs(os.path.dirname(idx_path), exist_ok=True)
     json.dump(out, open(idx_path, 'w'), indent=0)

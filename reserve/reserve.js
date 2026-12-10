@@ -64,22 +64,28 @@
   function plural(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
   // Nov 19: Beta Bud strains (new genetics in small runs) get a small red tag, same as on the website
   function betaTag(x) { return x && x.b ? '<span class="rbp-beta">Beta Bud</span>' : ''; }
-  // Dec 10: strain tiles (type colour band, β for Beta; the same tiles as Cultivera), built by the website on its own.
-  // A strain with a tile shows the tile instead of the type pill and Beta tag; one without keeps the pills.
-  var THUMBS = {};
+  // Dec 10: every strain shows a tile (type colour band, β for Beta; the same tiles as Cultivera), built by the website
+  // on its own. The colour always follows this menu's type: strains with art have a tile in each type colour, Beta
+  // strains without art get the β tile, and any other strain without art gets the plain Redbird tile.
+  var TIX = null;
   function thumbOf(x) {
-    if (!x) return '';
+    if (!x || !TIX) return '';
     var t = String(x.t || ''), T = t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
-    var own = THUMBS[x.n];
-    if (own && (!t || own.t.toLowerCase() === t.toLowerCase())) return own.u;   // never show a tile whose colour disagrees with the menu's type
-    return (x.b && THUMBS['Beta ' + T] && THUMBS['Beta ' + T].u) || '';
+    var own = TIX.strains[x.n], v = TIX.variants[x.n];
+    if (!/^(Indica|Sativa|Hybrid)$/.test(T)) {               // menu has no type: use the website's own tile if there is one
+      var g = own && (own.files || []).filter(function (p) { return /\/General\//.test(p); })[0];
+      return g ? '/' + g : '';
+    }
+    if (v && v[T]) return '/' + v[T];
+    if (x.b && TIX.strains['Beta ' + T]) return '/' + TIX.strains['Beta ' + T].files.filter(function (p) { return /\/General\//.test(p); })[0];
+    return TIX.plain[T] ? '/' + TIX.plain[T] : '';
   }
   function tile(x, cls) { var u = thumbOf(x); return u ? '<img class="rbp-tile' + (cls ? ' ' + cls : '') + '" src="' + u + '" alt="' + esc((x.b ? 'Beta ' : '') + (x.t || '')) + '" width="40" height="40">' : ''; }
   function tags(x) { return thumbOf(x) ? '' : betaTag(x) + typePill(x.t); }
   function loadThumbs() {
     fetch('/img/t/index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       if (!d || !d.strains) return;
-      Object.keys(d.strains).forEach(function (n) { var f = (d.strains[n].files || []).filter(function (p) { return /\/General\//.test(p); })[0]; if (f) THUMBS[n] = { u: '/' + f, t: String(d.strains[n].type || '') }; });
+      TIX = { strains: d.strains, variants: d.variants || {}, plain: d.plain || {} };
       render();
     }).catch(function () {});
   }
