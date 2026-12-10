@@ -498,6 +498,602 @@
 ]
 }
 },
+"variants": {
+"Acai Gelato": {
+"Hybrid": "img/t/any/Hybrid/Acai-Gelato.png",
+"Indica": "img/t/any/Indica/Acai-Gelato.png",
+"Sativa": "img/t/any/Sativa/Acai-Gelato.png"
+},
+"Apricot Moonshine": {
+"Hybrid": "img/t/any/Hybrid/Apricot-Moonshine.png",
+"Indica": "img/t/any/Indica/Apricot-Moonshine.png",
+"Sativa": "img/t/any/Sativa/Apricot-Moonshine.png"
+},
+"Berry Froyo": {
+"Hybrid": "img/t/any/Hybrid/Berry-Froyo.png",
+"Indica": "img/t/any/Indica/Berry-Froyo.png",
+"Sativa": "img/t/any/Sativa/Berry-Froyo.png"
+},
+"Birthday Cake": {
+"Hybrid": "img/t/any/Hybrid/Birthday-Cake.png",
+"Indica": "img/t/any/Indica/Birthday-Cake.png",
+"Sativa": "img/t/any/Sativa/Birthday-Cake.png"
+},
+"Black DOG": {
+"Hybrid": "img/t/any/Hybrid/Black-DOG.png",
+"Indica": "img/t/any/Indica/Black-DOG.png",
+"Sativa": "img/t/any/Sativa/Black-DOG.png"
+},
+"Black Dog": {
+"Hybrid": "img/t/any/Hybrid/Black-Dog.png",
+"Indica": "img/t/any/Indica/Black-Dog.png",
+"Sativa": "img/t/any/Sativa/Black-Dog.png"
+},
+"Blackberry Kush": {
+"Hybrid": "img/t/any/Hybrid/Blackberry-Kush.png",
+"Indica": "img/t/any/Indica/Blackberry-Kush.png",
+"Sativa": "img/t/any/Sativa/Blackberry-Kush.png"
+},
+"Blue Dream": {
+"Hybrid": "img/t/any/Hybrid/Blue-Dream.png",
+"Indica": "img/t/any/Indica/Blue-Dream.png",
+"Sativa": "img/t/any/Sativa/Blue-Dream.png"
+},
+"Blue Razzay": {
+"Hybrid": "img/t/any/Hybrid/Blue-Razzay.png",
+"Indica": "img/t/any/Indica/Blue-Razzay.png",
+"Sativa": "img/t/any/Sativa/Blue-Razzay.png"
+},
+"Blueberry Haze": {
+"Hybrid": "img/t/any/Hybrid/Blueberry-Haze.png",
+"Indica": "img/t/any/Indica/Blueberry-Haze.png",
+"Sativa": "img/t/any/Sativa/Blueberry-Haze.png"
+},
+"Bubba Smash": {
+"Hybrid": "img/t/any/Hybrid/Bubba-Smash.png",
+"Indica": "img/t/any/Indica/Bubba-Smash.png",
+"Sativa": "img/t/any/Sativa/Bubba-Smash.png"
+},
+"Candy Chrome": {
+"Hybrid": "img/t/any/Hybrid/Candy-Chrome.png",
+"Indica": "img/t/any/Indica/Candy-Chrome.png",
+"Sativa": "img/t/any/Sativa/Candy-Chrome.png"
+},
+"Cherry Concussion": {
+"Hybrid": "img/t/any/Hybrid/Cherry-Concussion.png",
+"Indica": "img/t/any/Indica/Cherry-Concussion.png",
+"Sativa": "img/t/any/Sativa/Cherry-Concussion.png"
+},
+"Chocolate Bars": {
+"Hybrid": "img/t/any/Hybrid/Chocolate-Bars.png",
+"Indica": "img/t/any/Indica/Chocolate-Bars.png",
+"Sativa": "img/t/any/Sativa/Chocolate-Bars.png"
+},
+"Collision Kush": {
+"Hybrid": "img/t/any/Hybrid/Collision-Kush.png",
+"Indica": "img/t/any/Indica/Collision-Kush.png",
+"Sativa": "img/t/any/Sativa/Collision-Kush.png"
+},
+"Colonel Crunch": {
+"Hybrid": "img/t/any/Hybrid/Colonel-Crunch.png",
+"Indica": "img/t/any/Indica/Colonel-Crunch.png",
+"Sativa": "img/t/any/Sativa/Colonel-Crunch.png"
+},
+"Crumbled Lime": {
+"Hybrid": "img/t/any/Hybrid/Crumbled-Lime.png",
+"Indica": "img/t/any/Indica/Crumbled-Lime.png",
+"Sativa": "img/t/any/Sativa/Crumbled-Lime.png"
+},
+"Crunch Berries": {
+"Hybrid": "img/t/any/Hybrid/Crunch-Berries.png",
+"Indica": "img/t/any/Indica/Crunch-Berries.png",
+"Sativa": "img/t/any/Sativa/Crunch-Berries.png"
+},
+"Do-Si-Dos": {
+"Hybrid": "img/t/any/Hybrid/Do-Si-Dos.png",
+"Indica": "img/t/any/Indica/Do-Si-Dos.png",
+"Sativa": "img/t/any/Sativa/Do-Si-Dos.png"
+},
+"Dosi Pop": {
+"Hybrid": "img/t/any/Hybrid/Dosi-Pop.png",
+"Indica": "img/t/any/Indica/Dosi-Pop.png",
+"Sativa": "img/t/any/Sativa/Dosi-Pop.png"
+},
+"Double Up Mints": {
+"Hybrid": "img/t/any/Hybrid/Double-Up-Mints.png",
+"Indica": "img/t/any/Indica/Double-Up-Mints.png",
+"Sativa": "img/t/any/Sativa/Double-Up-Mints.png"
+},
+"Fresh Powder": {
+"Hybrid": "img/t/any/Hybrid/Fresh-Powder.png",
+"Indica": "img/t/any/Indica/Fresh-Powder.png",
+"Sativa": "img/t/any/Sativa/Fresh-Powder.png"
+},
+"GMO": {
+"Hybrid": "img/t/any/Hybrid/GMO.png",
+"Indica": "img/t/any/Indica/GMO.png",
+"Sativa": "img/t/any/Sativa/GMO.png"
+},
+"Garlic Drip": {
+"Hybrid": "img/t/any/Hybrid/Garlic-Drip.png",
+"Indica": "img/t/any/Indica/Garlic-Drip.png",
+"Sativa": "img/t/any/Sativa/Garlic-Drip.png"
+},
+"Gelato": {
+"Hybrid": "img/t/any/Hybrid/Gelato.png",
+"Indica": "img/t/any/Indica/Gelato.png",
+"Sativa": "img/t/any/Sativa/Gelato.png"
+},
+"Gelato Mints": {
+"Hybrid": "img/t/any/Hybrid/Gelato-Mints.png",
+"Indica": "img/t/any/Indica/Gelato-Mints.png",
+"Sativa": "img/t/any/Sativa/Gelato-Mints.png"
+},
+"Gingerbread Man": {
+"Hybrid": "img/t/any/Hybrid/Gingerbread-Man.png",
+"Indica": "img/t/any/Indica/Gingerbread-Man.png",
+"Sativa": "img/t/any/Sativa/Gingerbread-Man.png"
+},
+"Grape Cake": {
+"Hybrid": "img/t/any/Hybrid/Grape-Cake.png",
+"Indica": "img/t/any/Indica/Grape-Cake.png",
+"Sativa": "img/t/any/Sativa/Grape-Cake.png"
+},
+"Grape Pie": {
+"Hybrid": "img/t/any/Hybrid/Grape-Pie.png",
+"Indica": "img/t/any/Indica/Grape-Pie.png",
+"Sativa": "img/t/any/Sativa/Grape-Pie.png"
+},
+"Honey Biscuit": {
+"Hybrid": "img/t/any/Hybrid/Honey-Biscuit.png",
+"Indica": "img/t/any/Indica/Honey-Biscuit.png",
+"Sativa": "img/t/any/Sativa/Honey-Biscuit.png"
+},
+"Ice Cream Cake": {
+"Hybrid": "img/t/any/Hybrid/Ice-Cream-Cake.png",
+"Indica": "img/t/any/Indica/Ice-Cream-Cake.png",
+"Sativa": "img/t/any/Sativa/Ice-Cream-Cake.png"
+},
+"Icicles": {
+"Hybrid": "img/t/any/Hybrid/Icicles.png",
+"Indica": "img/t/any/Indica/Icicles.png",
+"Sativa": "img/t/any/Sativa/Icicles.png"
+},
+"Jungle Fruit": {
+"Hybrid": "img/t/any/Hybrid/Jungle-Fruit.png",
+"Indica": "img/t/any/Indica/Jungle-Fruit.png",
+"Sativa": "img/t/any/Sativa/Jungle-Fruit.png"
+},
+"Kitchen Sink": {
+"Hybrid": "img/t/any/Hybrid/Kitchen-Sink.png",
+"Indica": "img/t/any/Indica/Kitchen-Sink.png",
+"Sativa": "img/t/any/Sativa/Kitchen-Sink.png"
+},
+"Kush Cream Cake": {
+"Hybrid": "img/t/any/Hybrid/Kush-Cream-Cake.png",
+"Indica": "img/t/any/Indica/Kush-Cream-Cake.png",
+"Sativa": "img/t/any/Sativa/Kush-Cream-Cake.png"
+},
+"Kush Mints": {
+"Hybrid": "img/t/any/Hybrid/Kush-Mints.png",
+"Indica": "img/t/any/Indica/Kush-Mints.png",
+"Sativa": "img/t/any/Sativa/Kush-Mints.png"
+},
+"LA Pop Rockz": {
+"Hybrid": "img/t/any/Hybrid/LA-Pop-Rockz.png",
+"Indica": "img/t/any/Indica/LA-Pop-Rockz.png",
+"Sativa": "img/t/any/Sativa/LA-Pop-Rockz.png"
+},
+"LA Wedding Pop": {
+"Hybrid": "img/t/any/Hybrid/LA-Wedding-Pop.png",
+"Indica": "img/t/any/Indica/LA-Wedding-Pop.png",
+"Sativa": "img/t/any/Sativa/LA-Wedding-Pop.png"
+},
+"Liberty Haze": {
+"Hybrid": "img/t/any/Hybrid/Liberty-Haze.png",
+"Indica": "img/t/any/Indica/Liberty-Haze.png",
+"Sativa": "img/t/any/Sativa/Liberty-Haze.png"
+},
+"Lip Smacker": {
+"Hybrid": "img/t/any/Hybrid/Lip-Smacker.png",
+"Indica": "img/t/any/Indica/Lip-Smacker.png",
+"Sativa": "img/t/any/Sativa/Lip-Smacker.png"
+},
+"MK Ultra": {
+"Hybrid": "img/t/any/Hybrid/MK-Ultra.png",
+"Indica": "img/t/any/Indica/MK-Ultra.png",
+"Sativa": "img/t/any/Sativa/MK-Ultra.png"
+},
+"Mai Tai Gushers": {
+"Hybrid": "img/t/any/Hybrid/Mai-Tai-Gushers.png",
+"Indica": "img/t/any/Indica/Mai-Tai-Gushers.png",
+"Sativa": "img/t/any/Sativa/Mai-Tai-Gushers.png"
+},
+"Maitai Gushers": {
+"Hybrid": "img/t/any/Hybrid/Maitai-Gushers.png",
+"Indica": "img/t/any/Indica/Maitai-Gushers.png",
+"Sativa": "img/t/any/Sativa/Maitai-Gushers.png"
+},
+"Milk & Cookies": {
+"Hybrid": "img/t/any/Hybrid/Milk-and-Cookies.png",
+"Indica": "img/t/any/Indica/Milk-and-Cookies.png",
+"Sativa": "img/t/any/Sativa/Milk-and-Cookies.png"
+},
+"Mint Smash": {
+"Hybrid": "img/t/any/Hybrid/Mint-Smash.png",
+"Indica": "img/t/any/Indica/Mint-Smash.png",
+"Sativa": "img/t/any/Sativa/Mint-Smash.png"
+},
+"Miracle Fruit": {
+"Hybrid": "img/t/any/Hybrid/Miracle-Fruit.png",
+"Indica": "img/t/any/Indica/Miracle-Fruit.png",
+"Sativa": "img/t/any/Sativa/Miracle-Fruit.png"
+},
+"Mitten Cake Batter": {
+"Hybrid": "img/t/any/Hybrid/Mitten-Cake-Batter.png",
+"Indica": "img/t/any/Indica/Mitten-Cake-Batter.png",
+"Sativa": "img/t/any/Sativa/Mitten-Cake-Batter.png"
+},
+"Nila Waffer": {
+"Hybrid": "img/t/any/Hybrid/Nila-Waffer.png",
+"Indica": "img/t/any/Indica/Nila-Waffer.png",
+"Sativa": "img/t/any/Sativa/Nila-Waffer.png"
+},
+"Nilla Wafer": {
+"Hybrid": "img/t/any/Hybrid/Nilla-Wafer.png",
+"Indica": "img/t/any/Indica/Nilla-Wafer.png",
+"Sativa": "img/t/any/Sativa/Nilla-Wafer.png"
+},
+"Orange Cookies": {
+"Hybrid": "img/t/any/Hybrid/Orange-Cookies.png",
+"Indica": "img/t/any/Indica/Orange-Cookies.png",
+"Sativa": "img/t/any/Sativa/Orange-Cookies.png"
+},
+"Orange Kush Mints": {
+"Hybrid": "img/t/any/Hybrid/Orange-Kush-Mints.png",
+"Indica": "img/t/any/Indica/Orange-Kush-Mints.png",
+"Sativa": "img/t/any/Sativa/Orange-Kush-Mints.png"
+},
+"Papaya Cake": {
+"Hybrid": "img/t/any/Hybrid/Papaya-Cake.png",
+"Indica": "img/t/any/Indica/Papaya-Cake.png",
+"Sativa": "img/t/any/Sativa/Papaya-Cake.png"
+},
+"Party Foul": {
+"Hybrid": "img/t/any/Hybrid/Party-Foul.png",
+"Indica": "img/t/any/Indica/Party-Foul.png",
+"Sativa": "img/t/any/Sativa/Party-Foul.png"
+},
+"Raspberry Dosido": {
+"Hybrid": "img/t/any/Hybrid/Raspberry-Dosido.png",
+"Indica": "img/t/any/Indica/Raspberry-Dosido.png",
+"Sativa": "img/t/any/Sativa/Raspberry-Dosido.png"
+},
+"Scoops": {
+"Hybrid": "img/t/any/Hybrid/Scoops.png",
+"Indica": "img/t/any/Indica/Scoops.png",
+"Sativa": "img/t/any/Sativa/Scoops.png"
+},
+"Shipera Sour": {
+"Hybrid": "img/t/any/Hybrid/Shipera-Sour.png",
+"Indica": "img/t/any/Indica/Shipera-Sour.png",
+"Sativa": "img/t/any/Sativa/Shipera-Sour.png"
+},
+"Sour Diesel": {
+"Hybrid": "img/t/any/Hybrid/Sour-Diesel.png",
+"Indica": "img/t/any/Indica/Sour-Diesel.png",
+"Sativa": "img/t/any/Sativa/Sour-Diesel.png"
+},
+"Sour Power OG": {
+"Hybrid": "img/t/any/Hybrid/Sour-Power-OG.png",
+"Indica": "img/t/any/Indica/Sour-Power-OG.png",
+"Sativa": "img/t/any/Sativa/Sour-Power-OG.png"
+},
+"Space Cream": {
+"Hybrid": "img/t/any/Hybrid/Space-Cream.png",
+"Indica": "img/t/any/Indica/Space-Cream.png",
+"Sativa": "img/t/any/Sativa/Space-Cream.png"
+},
+"Strawberries & Cream": {
+"Hybrid": "img/t/any/Hybrid/Strawberries-and-Cream.png",
+"Indica": "img/t/any/Indica/Strawberries-and-Cream.png",
+"Sativa": "img/t/any/Sativa/Strawberries-and-Cream.png"
+},
+"Sundae Driver": {
+"Hybrid": "img/t/any/Hybrid/Sundae-Driver.png",
+"Indica": "img/t/any/Indica/Sundae-Driver.png",
+"Sativa": "img/t/any/Sativa/Sundae-Driver.png"
+},
+"Sunset Gushers": {
+"Hybrid": "img/t/any/Hybrid/Sunset-Gushers.png",
+"Indica": "img/t/any/Indica/Sunset-Gushers.png",
+"Sativa": "img/t/any/Sativa/Sunset-Gushers.png"
+},
+"Tropic Heat": {
+"Hybrid": "img/t/any/Hybrid/Tropic-Heat.png",
+"Indica": "img/t/any/Indica/Tropic-Heat.png",
+"Sativa": "img/t/any/Sativa/Tropic-Heat.png"
+},
+"Tropicanna Garlic": {
+"Hybrid": "img/t/any/Hybrid/Tropicanna-Garlic.png",
+"Indica": "img/t/any/Indica/Tropicanna-Garlic.png",
+"Sativa": "img/t/any/Sativa/Tropicanna-Garlic.png"
+},
+"Tropicanna Haze": {
+"Hybrid": "img/t/any/Hybrid/Tropicanna-Haze.png",
+"Indica": "img/t/any/Indica/Tropicanna-Haze.png",
+"Sativa": "img/t/any/Sativa/Tropicanna-Haze.png"
+},
+"Truffle Butter": {
+"Hybrid": "img/t/any/Hybrid/Truffle-Butter.png",
+"Indica": "img/t/any/Indica/Truffle-Butter.png",
+"Sativa": "img/t/any/Sativa/Truffle-Butter.png"
+},
+"Truffle Pig": {
+"Hybrid": "img/t/any/Hybrid/Truffle-Pig.png",
+"Indica": "img/t/any/Indica/Truffle-Pig.png",
+"Sativa": "img/t/any/Sativa/Truffle-Pig.png"
+},
+"Ultra Sour Chem": {
+"Hybrid": "img/t/any/Hybrid/Ultra-Sour-Chem.png",
+"Indica": "img/t/any/Indica/Ultra-Sour-Chem.png",
+"Sativa": "img/t/any/Sativa/Ultra-Sour-Chem.png"
+},
+"Ultra Sour Chem OG": {
+"Hybrid": "img/t/any/Hybrid/Ultra-Sour-Chem-OG.png",
+"Indica": "img/t/any/Indica/Ultra-Sour-Chem-OG.png",
+"Sativa": "img/t/any/Sativa/Ultra-Sour-Chem-OG.png"
+},
+"Wedding Cake": {
+"Hybrid": "img/t/any/Hybrid/Wedding-Cake.png",
+"Indica": "img/t/any/Indica/Wedding-Cake.png",
+"Sativa": "img/t/any/Sativa/Wedding-Cake.png"
+},
+"White OG": {
+"Hybrid": "img/t/any/Hybrid/White-OG.png",
+"Indica": "img/t/any/Indica/White-OG.png",
+"Sativa": "img/t/any/Sativa/White-OG.png"
+},
+"Yuck Mouth": {
+"Hybrid": "img/t/any/Hybrid/Yuck-Mouth.png",
+"Indica": "img/t/any/Indica/Yuck-Mouth.png",
+"Sativa": "img/t/any/Sativa/Yuck-Mouth.png"
+},
+"Zaitai": {
+"Hybrid": "img/t/any/Hybrid/Zaitai.png",
+"Indica": "img/t/any/Indica/Zaitai.png",
+"Sativa": "img/t/any/Sativa/Zaitai.png"
+}
+},
+"plain": {
+"Hybrid": "img/t/any/Hybrid/_Redbird.png",
+"Indica": "img/t/any/Indica/_Redbird.png",
+"Sativa": "img/t/any/Sativa/_Redbird.png"
+},
+"variantHash": {
+"img/t/any/Hybrid/Acai-Gelato.png": "b96f7bc84b6ad957",
+"img/t/any/Indica/Acai-Gelato.png": "b34bf7dfee616982",
+"img/t/any/Sativa/Acai-Gelato.png": "1838302fbe4cb32e",
+"img/t/any/Hybrid/Apricot-Moonshine.png": "f22513b347854fde",
+"img/t/any/Indica/Apricot-Moonshine.png": "76ba7d01beb51a03",
+"img/t/any/Sativa/Apricot-Moonshine.png": "b7d889c4e9fdfe9f",
+"img/t/any/Hybrid/Berry-Froyo.png": "91689e862cccc710",
+"img/t/any/Indica/Berry-Froyo.png": "68b53fed52f9ec3a",
+"img/t/any/Sativa/Berry-Froyo.png": "2270ee5b07c5f00a",
+"img/t/any/Hybrid/Birthday-Cake.png": "d5eff90a03d48edd",
+"img/t/any/Indica/Birthday-Cake.png": "a89caf135139f286",
+"img/t/any/Sativa/Birthday-Cake.png": "b05f9dac2f9ec9b7",
+"img/t/any/Hybrid/Black-DOG.png": "c183391f5c542710",
+"img/t/any/Indica/Black-DOG.png": "2383304c39185b19",
+"img/t/any/Sativa/Black-DOG.png": "b6ca76cf6d657c3f",
+"img/t/any/Hybrid/Black-Dog.png": "13277edc57683a02",
+"img/t/any/Indica/Black-Dog.png": "8c33f2c2a8227235",
+"img/t/any/Sativa/Black-Dog.png": "d5b37c17f75bfc9a",
+"img/t/any/Hybrid/Blackberry-Kush.png": "079d20983bd5ba33",
+"img/t/any/Indica/Blackberry-Kush.png": "9ccad5fbe6901f40",
+"img/t/any/Sativa/Blackberry-Kush.png": "52a9ed6db62fa7f3",
+"img/t/any/Hybrid/Blue-Dream.png": "df414f7486e03443",
+"img/t/any/Indica/Blue-Dream.png": "ab967960863ed681",
+"img/t/any/Sativa/Blue-Dream.png": "f87207c44f10c0de",
+"img/t/any/Hybrid/Blue-Razzay.png": "645bfd93b6e8eb19",
+"img/t/any/Indica/Blue-Razzay.png": "ca181a773f49794f",
+"img/t/any/Sativa/Blue-Razzay.png": "18141566522199f0",
+"img/t/any/Hybrid/Blueberry-Haze.png": "24151cea1ffe858f",
+"img/t/any/Indica/Blueberry-Haze.png": "2918fa96cc096513",
+"img/t/any/Sativa/Blueberry-Haze.png": "48b9815f6aaeab20",
+"img/t/any/Hybrid/Bubba-Smash.png": "8bf78894ce8140fe",
+"img/t/any/Indica/Bubba-Smash.png": "648ce3c8f39436cc",
+"img/t/any/Sativa/Bubba-Smash.png": "2205670788e65bef",
+"img/t/any/Hybrid/Candy-Chrome.png": "bc3e07424f718700",
+"img/t/any/Indica/Candy-Chrome.png": "0fabec72345bacf8",
+"img/t/any/Sativa/Candy-Chrome.png": "f0e0fe6575df36fd",
+"img/t/any/Hybrid/Cherry-Concussion.png": "7ddee1925c9096aa",
+"img/t/any/Indica/Cherry-Concussion.png": "5901a7436a1263ac",
+"img/t/any/Sativa/Cherry-Concussion.png": "0fe3e37c2269a84e",
+"img/t/any/Hybrid/Chocolate-Bars.png": "048e74f5314d78e6",
+"img/t/any/Indica/Chocolate-Bars.png": "b0f295ba449c3d2b",
+"img/t/any/Sativa/Chocolate-Bars.png": "2ce637924b483949",
+"img/t/any/Hybrid/Collision-Kush.png": "8459b037e68f8048",
+"img/t/any/Indica/Collision-Kush.png": "145428b457a272f9",
+"img/t/any/Sativa/Collision-Kush.png": "67f8fe728a6e2253",
+"img/t/any/Hybrid/Colonel-Crunch.png": "2b35e2ce3b69ce5d",
+"img/t/any/Indica/Colonel-Crunch.png": "2cf8c865ce475f8c",
+"img/t/any/Sativa/Colonel-Crunch.png": "1a6f9b4b378d189e",
+"img/t/any/Hybrid/Crumbled-Lime.png": "93b9ccf70bd8b29c",
+"img/t/any/Indica/Crumbled-Lime.png": "d1c95469a01d5350",
+"img/t/any/Sativa/Crumbled-Lime.png": "9b4adcdf8be175be",
+"img/t/any/Hybrid/Crunch-Berries.png": "541d575f457d26f7",
+"img/t/any/Indica/Crunch-Berries.png": "d4cd7eed3aaa118f",
+"img/t/any/Sativa/Crunch-Berries.png": "06ba67e2ff987ef4",
+"img/t/any/Hybrid/Do-Si-Dos.png": "9838c0735d09d41c",
+"img/t/any/Indica/Do-Si-Dos.png": "948f939c09c1ffaa",
+"img/t/any/Sativa/Do-Si-Dos.png": "1dfd97f23d2a2320",
+"img/t/any/Hybrid/Dosi-Pop.png": "702683e1246def0d",
+"img/t/any/Indica/Dosi-Pop.png": "38794f4564f4f2eb",
+"img/t/any/Sativa/Dosi-Pop.png": "6105096ff2cd9732",
+"img/t/any/Hybrid/Double-Up-Mints.png": "e9200e3438baa662",
+"img/t/any/Indica/Double-Up-Mints.png": "6dc853b189aeb0bc",
+"img/t/any/Sativa/Double-Up-Mints.png": "5f1329fe1ba99d01",
+"img/t/any/Hybrid/Fresh-Powder.png": "036f4f3def60992b",
+"img/t/any/Indica/Fresh-Powder.png": "bd7b2032384b2ee8",
+"img/t/any/Sativa/Fresh-Powder.png": "36b7360e3b5bc02e",
+"img/t/any/Hybrid/GMO.png": "7ab68e3681073398",
+"img/t/any/Indica/GMO.png": "6590a0784b54e51b",
+"img/t/any/Sativa/GMO.png": "d09ee8cd70c2b34b",
+"img/t/any/Hybrid/Garlic-Drip.png": "eb0dff589429fc6e",
+"img/t/any/Indica/Garlic-Drip.png": "d187165f5a9ad135",
+"img/t/any/Sativa/Garlic-Drip.png": "2d2570c65a33a8fd",
+"img/t/any/Hybrid/Gelato.png": "ea8570f2f1d81244",
+"img/t/any/Indica/Gelato.png": "c71710269cf82f7a",
+"img/t/any/Sativa/Gelato.png": "90c9a1505687f2e5",
+"img/t/any/Hybrid/Gelato-Mints.png": "343c957f97bf583d",
+"img/t/any/Indica/Gelato-Mints.png": "5c61565ac2f8f26a",
+"img/t/any/Sativa/Gelato-Mints.png": "cdb886e149325314",
+"img/t/any/Hybrid/Gingerbread-Man.png": "9353b5757c72e585",
+"img/t/any/Indica/Gingerbread-Man.png": "f4e37647e3306c4e",
+"img/t/any/Sativa/Gingerbread-Man.png": "38d8f93f02f21bf7",
+"img/t/any/Hybrid/Grape-Cake.png": "8a4e1b8318ce078a",
+"img/t/any/Indica/Grape-Cake.png": "8c029b2b4fdaed40",
+"img/t/any/Sativa/Grape-Cake.png": "ad717304317996d6",
+"img/t/any/Hybrid/Grape-Pie.png": "2c4942211bf1d278",
+"img/t/any/Indica/Grape-Pie.png": "3147e61ffafa04a0",
+"img/t/any/Sativa/Grape-Pie.png": "1475b76db491d0a0",
+"img/t/any/Hybrid/Honey-Biscuit.png": "29f3dd9b5e0c7ac5",
+"img/t/any/Indica/Honey-Biscuit.png": "ebb9dc90546d2451",
+"img/t/any/Sativa/Honey-Biscuit.png": "e565fa9299ecc874",
+"img/t/any/Hybrid/Ice-Cream-Cake.png": "678a2b04cbead5b6",
+"img/t/any/Indica/Ice-Cream-Cake.png": "8e7c9d862680f212",
+"img/t/any/Sativa/Ice-Cream-Cake.png": "30e3370a307b833b",
+"img/t/any/Hybrid/Icicles.png": "c3de8e1c55dbf2f5",
+"img/t/any/Indica/Icicles.png": "d09c1a4e05633825",
+"img/t/any/Sativa/Icicles.png": "2365dca268f0c8ba",
+"img/t/any/Hybrid/Jungle-Fruit.png": "8e82579fa2767215",
+"img/t/any/Indica/Jungle-Fruit.png": "f829e04a8c84d1b2",
+"img/t/any/Sativa/Jungle-Fruit.png": "dfa3c92c81f7c75f",
+"img/t/any/Hybrid/Kitchen-Sink.png": "e68e037e6a825bb6",
+"img/t/any/Indica/Kitchen-Sink.png": "8e172dc4432c0845",
+"img/t/any/Sativa/Kitchen-Sink.png": "1c92a7db0db1d927",
+"img/t/any/Hybrid/Kush-Cream-Cake.png": "5fd9a8b703888146",
+"img/t/any/Indica/Kush-Cream-Cake.png": "e0354b46e90cf50e",
+"img/t/any/Sativa/Kush-Cream-Cake.png": "f9ea2b61493f49ad",
+"img/t/any/Hybrid/Kush-Mints.png": "315e9b03c53c16ee",
+"img/t/any/Indica/Kush-Mints.png": "be8d7bbcc445716b",
+"img/t/any/Sativa/Kush-Mints.png": "d50fab6fd4467028",
+"img/t/any/Hybrid/LA-Pop-Rockz.png": "193a810fdaa4d254",
+"img/t/any/Indica/LA-Pop-Rockz.png": "06a777aa39fcbc36",
+"img/t/any/Sativa/LA-Pop-Rockz.png": "9dd1aaf3a159806e",
+"img/t/any/Hybrid/LA-Wedding-Pop.png": "ae90953a3c31540c",
+"img/t/any/Indica/LA-Wedding-Pop.png": "edc61220eec7ae3e",
+"img/t/any/Sativa/LA-Wedding-Pop.png": "9aab750e4e3dcdd7",
+"img/t/any/Hybrid/Liberty-Haze.png": "05a11c2a77f41958",
+"img/t/any/Indica/Liberty-Haze.png": "5cf7358677ddeeab",
+"img/t/any/Sativa/Liberty-Haze.png": "9d90c94db7617d1a",
+"img/t/any/Hybrid/Lip-Smacker.png": "404c1b26c8f0c71f",
+"img/t/any/Indica/Lip-Smacker.png": "437d862b1f9d7b1c",
+"img/t/any/Sativa/Lip-Smacker.png": "326098941aff3f5f",
+"img/t/any/Hybrid/MK-Ultra.png": "4bd9277a35a52545",
+"img/t/any/Indica/MK-Ultra.png": "8d3e70e51569740d",
+"img/t/any/Sativa/MK-Ultra.png": "abe01f6dfd6b5ea9",
+"img/t/any/Hybrid/Mai-Tai-Gushers.png": "99795be8ff0490da",
+"img/t/any/Indica/Mai-Tai-Gushers.png": "184cb92065f629d4",
+"img/t/any/Sativa/Mai-Tai-Gushers.png": "b1a0d673e790cfac",
+"img/t/any/Hybrid/Maitai-Gushers.png": "08c6e97c2d74cef9",
+"img/t/any/Indica/Maitai-Gushers.png": "e2771670b45f3a26",
+"img/t/any/Sativa/Maitai-Gushers.png": "9ff2f3f329d1f62a",
+"img/t/any/Hybrid/Milk-and-Cookies.png": "e9c233a3ba87e58d",
+"img/t/any/Indica/Milk-and-Cookies.png": "03be5745048deb3f",
+"img/t/any/Sativa/Milk-and-Cookies.png": "36a85e53f7ad994c",
+"img/t/any/Hybrid/Mint-Smash.png": "e4294e86589e740a",
+"img/t/any/Indica/Mint-Smash.png": "f04fb43c473ad3eb",
+"img/t/any/Sativa/Mint-Smash.png": "405c204e62b8377d",
+"img/t/any/Hybrid/Miracle-Fruit.png": "1acc24065212c8f7",
+"img/t/any/Indica/Miracle-Fruit.png": "69eacc1e9c8ace1e",
+"img/t/any/Sativa/Miracle-Fruit.png": "7220c9b1a91e1ece",
+"img/t/any/Hybrid/Mitten-Cake-Batter.png": "774873836bc40c47",
+"img/t/any/Indica/Mitten-Cake-Batter.png": "d7d272677d2b77a4",
+"img/t/any/Sativa/Mitten-Cake-Batter.png": "7af3f4fee4b06ce1",
+"img/t/any/Hybrid/Nila-Waffer.png": "d97ec2e12fa45eec",
+"img/t/any/Indica/Nila-Waffer.png": "78af36d29624ae5b",
+"img/t/any/Sativa/Nila-Waffer.png": "bb16b3de4ca4708d",
+"img/t/any/Hybrid/Nilla-Wafer.png": "71a39f311b70ee5c",
+"img/t/any/Indica/Nilla-Wafer.png": "225dd3f0a6f230cc",
+"img/t/any/Sativa/Nilla-Wafer.png": "acdf57aa5902dd3d",
+"img/t/any/Hybrid/Orange-Cookies.png": "a3fb3cb91350f1eb",
+"img/t/any/Indica/Orange-Cookies.png": "25831d15e8f2d0c9",
+"img/t/any/Sativa/Orange-Cookies.png": "c60bfa79de4e064c",
+"img/t/any/Hybrid/Orange-Kush-Mints.png": "3f5f3da45ea8e575",
+"img/t/any/Indica/Orange-Kush-Mints.png": "6d149fc94b1d3e37",
+"img/t/any/Sativa/Orange-Kush-Mints.png": "1a22884bd074bd21",
+"img/t/any/Hybrid/Papaya-Cake.png": "05e93ed5cb66eb47",
+"img/t/any/Indica/Papaya-Cake.png": "11afcb83db19e044",
+"img/t/any/Sativa/Papaya-Cake.png": "7fd823de1f9ea3bf",
+"img/t/any/Hybrid/Party-Foul.png": "c25d229be6599b3d",
+"img/t/any/Indica/Party-Foul.png": "64cb92556d122805",
+"img/t/any/Sativa/Party-Foul.png": "8795d299515e49ae",
+"img/t/any/Hybrid/Raspberry-Dosido.png": "58e158815a3fe3c2",
+"img/t/any/Indica/Raspberry-Dosido.png": "b2af7d97be587a21",
+"img/t/any/Sativa/Raspberry-Dosido.png": "283d7148e422678b",
+"img/t/any/Hybrid/Scoops.png": "8c144933a313158e",
+"img/t/any/Indica/Scoops.png": "ff9bce098fd4133c",
+"img/t/any/Sativa/Scoops.png": "79cf87e6654a5abd",
+"img/t/any/Hybrid/Shipera-Sour.png": "2c71ea8fc8220c4d",
+"img/t/any/Indica/Shipera-Sour.png": "7fba3979869ed807",
+"img/t/any/Sativa/Shipera-Sour.png": "48c0a7179c457c39",
+"img/t/any/Hybrid/Sour-Diesel.png": "be61b092e6153f68",
+"img/t/any/Indica/Sour-Diesel.png": "dd17318ed31fa4c5",
+"img/t/any/Sativa/Sour-Diesel.png": "cc9d0f8802913dff",
+"img/t/any/Hybrid/Sour-Power-OG.png": "a18cbc6e254546d6",
+"img/t/any/Indica/Sour-Power-OG.png": "675b501b9dd54e52",
+"img/t/any/Sativa/Sour-Power-OG.png": "e7e377baa907ab30",
+"img/t/any/Hybrid/Space-Cream.png": "c91e7ccb55519182",
+"img/t/any/Indica/Space-Cream.png": "f87b0edcfb6de56f",
+"img/t/any/Sativa/Space-Cream.png": "aae8a52504517449",
+"img/t/any/Hybrid/Strawberries-and-Cream.png": "3bd85e32ff69262c",
+"img/t/any/Indica/Strawberries-and-Cream.png": "b961aba91d63699b",
+"img/t/any/Sativa/Strawberries-and-Cream.png": "ca87c812944ecd9b",
+"img/t/any/Hybrid/Sundae-Driver.png": "cd0d13c09ba2f369",
+"img/t/any/Indica/Sundae-Driver.png": "8da228732409b1f4",
+"img/t/any/Sativa/Sundae-Driver.png": "06a953e75d566b22",
+"img/t/any/Hybrid/Sunset-Gushers.png": "490285c21759a271",
+"img/t/any/Indica/Sunset-Gushers.png": "fcddde7dd5351eaf",
+"img/t/any/Sativa/Sunset-Gushers.png": "cfb9f68101bfe876",
+"img/t/any/Hybrid/Tropic-Heat.png": "a058d9aa2476052c",
+"img/t/any/Indica/Tropic-Heat.png": "62c2e4b1c8c40cdb",
+"img/t/any/Sativa/Tropic-Heat.png": "dd793dbd024db644",
+"img/t/any/Hybrid/Tropicanna-Garlic.png": "85a1e3a71b75c09b",
+"img/t/any/Indica/Tropicanna-Garlic.png": "5147a4bfce0e2f74",
+"img/t/any/Sativa/Tropicanna-Garlic.png": "dac56f5205c83d02",
+"img/t/any/Hybrid/Tropicanna-Haze.png": "48f884aed01e717b",
+"img/t/any/Indica/Tropicanna-Haze.png": "cc3844cecd64aefa",
+"img/t/any/Sativa/Tropicanna-Haze.png": "42bf37817329914c",
+"img/t/any/Hybrid/Truffle-Butter.png": "42fdb1241bd164c5",
+"img/t/any/Indica/Truffle-Butter.png": "ac21af4270cd88c4",
+"img/t/any/Sativa/Truffle-Butter.png": "158ff8b59d5a2f9f",
+"img/t/any/Hybrid/Truffle-Pig.png": "e109cfe4255ecb49",
+"img/t/any/Indica/Truffle-Pig.png": "1d82c3d9df30210c",
+"img/t/any/Sativa/Truffle-Pig.png": "eb2a56222aa3f752",
+"img/t/any/Hybrid/Ultra-Sour-Chem.png": "594382f4e649d85a",
+"img/t/any/Indica/Ultra-Sour-Chem.png": "de8ca4c6884ce777",
+"img/t/any/Sativa/Ultra-Sour-Chem.png": "8dc9b20668e7eec6",
+"img/t/any/Hybrid/Ultra-Sour-Chem-OG.png": "073c250725632819",
+"img/t/any/Indica/Ultra-Sour-Chem-OG.png": "5691ec27af2cddec",
+"img/t/any/Sativa/Ultra-Sour-Chem-OG.png": "f21bc1c5949d6bab",
+"img/t/any/Hybrid/Wedding-Cake.png": "57469298ca53882e",
+"img/t/any/Indica/Wedding-Cake.png": "18502e38758b3b1d",
+"img/t/any/Sativa/Wedding-Cake.png": "be6cc495fe6817d4",
+"img/t/any/Hybrid/White-OG.png": "a24d346b80af95f0",
+"img/t/any/Indica/White-OG.png": "b01c59b034aea965",
+"img/t/any/Sativa/White-OG.png": "90466d96f1a20f92",
+"img/t/any/Hybrid/Yuck-Mouth.png": "e6cdb100ae944ff2",
+"img/t/any/Indica/Yuck-Mouth.png": "938d5b17a913a6d4",
+"img/t/any/Sativa/Yuck-Mouth.png": "a7506969dd9a25b5",
+"img/t/any/Hybrid/Zaitai.png": "8b6da2711dd5787f",
+"img/t/any/Indica/Zaitai.png": "478cd1606e4664bb",
+"img/t/any/Sativa/Zaitai.png": "ae9b901fdd51dae4",
+"img/t/any/Hybrid/_Redbird.png": "4891541c314a77db",
+"img/t/any/Indica/_Redbird.png": "99fe0495e4addd82",
+"img/t/any/Sativa/_Redbird.png": "c48986f28166b2d2"
+},
 "files": [
 {
 "path": "img/t/3.5g/Hella-Jelly_3.5g.png",
