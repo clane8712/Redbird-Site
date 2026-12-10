@@ -1,0 +1,44 @@
+# Strain art, all automatic (Dec 10). The Redbird Website Apps Script (ArtSync.gs) sends new strain art and strain
+# types to art-src/. This builds the website picture, the drop-alert copy and every Cultivera thumbnail, commits them,
+# and publishes the site. Nobody needs to run anything; "Run workflow" on the Actions tab rebuilds by hand if wanted.
+name: Strain art
+on:
+  push:
+    branches: [main]
+    paths: ['art-src/**', 'tools/strain-art/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: strain-art
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: |
+          pip install pillow playwright
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-dejavu-core
+      - name: Build art and thumbnails
+        run: python tools/strain-art/build.py
+      - name: Commit
+        run: |
+          git config user.name "Redbird art bot"
+          git config user.email "redbird@redbird-cannabis.com"
+          git add -A img assets/site.js email-art.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Strain art and thumbnails built automatically"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Publish the site
+        continue-on-error: true
+        run: |
+          curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/pages/builds
