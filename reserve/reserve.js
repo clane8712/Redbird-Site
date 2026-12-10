@@ -22,13 +22,13 @@
     { k: '7',     sec: 'flower', col: '7g',     lab: '7g',        chip: '7g',       sku: '7g Flower',      name: '7g Flower',        price: 16.66, step: 5 },
     { k: 'pm',    sec: 'flower', col: '14g',    lab: 'Micro 14g', chip: '14g',      sku: '14g Micros',     name: '14g Micro Buds',   price: 33.33, step: 5 },
     { k: '28',    sec: 'flower', col: '28g',    lab: '28g',       chip: '28g',      sku: '28g Flower',     name: '28g Flower',       price: 60,    step: 1 },
-    { k: 'j1',    sec: 'pre', grp: 'g1', col: 'Single', lab: '1g single',  chip: '1g',       sku: '1g Singles',     name: '1g Single Joints', price: 2,     step: 25 },
-    { k: 'j1x2',  sec: 'pre', grp: 'g1', col: '2pk',    lab: '1g 2pk',     chip: '1g 2pk',   sku: '1g 2pk Joints',  name: '1g Joints 2pk',    price: 4,     step: 25 },
-    { k: 'j1x5',  sec: 'pre', grp: 'g1', col: '5pk',    lab: '1g 5pk',     chip: '1g 5pk',   sku: '1g 5pk Joints',  name: '1g Joints 5pk',    price: 10,    step: 10 },
-    { k: 'j1x14', sec: 'pre', grp: 'g1', col: '14pk',   lab: '1g 14pk',    chip: '1g 14pk',  sku: '1g 14pk Joints', name: '1g Joints 14pk',   price: 20,    step: 5 },
-    { k: 'j2',    sec: 'pre', grp: 'g5', col: '2pk',    lab: '0.5g 2pk',   chip: '.5g 2pk',  sku: '2pk Joints',     name: '0.5g Joints 2pk',  price: 2.5,   step: 25 },
-    { k: 'j10',   sec: 'pre', grp: 'g5', col: '10pk',   lab: '0.5g 10pk',  chip: '.5g 10pk', sku: '10pk Joints',    name: '0.5g Joints 10pk', price: 10,    step: 10 },
-    { k: 'j28',   sec: 'pre', grp: 'g5', col: '28pk',   lab: '0.5g 28pk',  chip: '.5g 28pk', sku: '28pk Joints',    name: '0.5g Joints 28pk', price: 20,    step: 5 }
+    { k: 'j1',    sec: 'pre', grp: 'g1', col: 'Single', lab: '1g single',  chip: '1g', short: 'Single',       sku: '1g Singles',     name: '1g Single Joints', price: 2,     step: 25 },
+    { k: 'j1x2',  sec: 'pre', grp: 'g1', col: '2pk',    lab: '1g 2pk',     chip: '1g 2pk', short: '2pk',   sku: '1g 2pk Joints',  name: '1g Joints 2pk',    price: 4,     step: 25 },
+    { k: 'j1x5',  sec: 'pre', grp: 'g1', col: '5pk',    lab: '1g 5pk',     chip: '1g 5pk', short: '5pk',   sku: '1g 5pk Joints',  name: '1g Joints 5pk',    price: 10,    step: 10 },
+    { k: 'j1x14', sec: 'pre', grp: 'g1', col: '14pk',   lab: '1g 14pk',    chip: '1g 14pk', short: '14pk',  sku: '1g 14pk Joints', name: '1g Joints 14pk',   price: 20,    step: 5 },
+    { k: 'j2',    sec: 'pre', grp: 'g5', col: '2pk',    lab: '0.5g 2pk',   chip: '0.5g 2pk', short: '2pk',  sku: '2pk Joints',     name: '0.5g Joints 2pk',  price: 2.5,   step: 25 },
+    { k: 'j10',   sec: 'pre', grp: 'g5', col: '10pk',   lab: '0.5g 10pk',  chip: '0.5g 10pk', short: '10pk', sku: '10pk Joints',    name: '0.5g Joints 10pk', price: 10,    step: 10 },
+    { k: 'j28',   sec: 'pre', grp: 'g5', col: '28pk',   lab: '0.5g 28pk',  chip: '0.5g 28pk', short: '28pk', sku: '28pk Joints',    name: '0.5g Joints 28pk', price: 20,    step: 5 }
   ];
   var SIZE = {}; SIZES.forEach(function (z) { SIZE[z.k] = z; });
   var CHIPS = [['Flower', ['35', '7', '28']], ['Micro Buds', ['pm']], ['Pre-rolls', ['j1', 'j1x2', 'j1x5', 'j1x14', 'j2', 'j10', 'j28']]];
@@ -332,24 +332,36 @@
     }).join('') + '</div>';
     if (g >= 0 && CHIPS[g][1].length > 1) {
       var keys = CHIPS[g][1], all = keys.every(function (k) { return S.sizes[k]; });
-      html += '<div class="rbp-seg2" role="group" aria-label="Size"><span class="rbp-mono">Size</span>' + keys.map(function (k) {
-        var on = !all && !!S.sizes[k];
-        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '" data-act="psize" data-k="' + k + '" aria-pressed="' + on + '">' + SIZE[k].chip + '</button>';
+      var cgs = chipGroups(CHIPS[g]);
+      html += '<div class="rbp-seg2" role="group" aria-label="Size">' + cgs.map(function (cg) {
+        return '<span class="rbp-seg2-grp"><span class="rbp-mono">' + (cg[2] ? cg[0] : 'Size') + '</span>' + cg[1].map(function (k) {
+          var on = !all && !!S.sizes[k];
+          return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '" data-act="psize" data-k="' + k + '" aria-pressed="' + on + '" aria-label="' + SIZE[k].name + '">' + chipLabel(k, cg[2]) + '</button>';
+        }).join('') + '</span>';
       }).join('') + (all ? '<span class="rbp-seg2-hint">All sizes</span>' : '') + '</div>';
     }
     return html + '</div>';
   }
+
+  // Pre-rolls show as two labeled groups (1g joints / 0.5g joints) with short chips (Single, 2pk...), like Flower and Micro Buds.
+  function chipGroups(g) {
+    if (g[0] !== 'Pre-rolls') return [[g[0], g[1], false]];
+    return ['g1', 'g5'].map(function (gk) { return [GRP_NAME[gk], g[1].filter(function (k) { return SIZE[k].grp === gk; }), true]; });
+  }
+  function chipLabel(k, short) { return short ? SIZE[k].short : SIZE[k].chip; }
 
   function tools(weeks, locked) {
     if (phone()) return phoneTypes(locked) + legend();   // phones: just one row of product types, no search / size chips / month tabs
     var L = locked ? ' data-act="locked"' : '';
     var html = '<div class="rbp-sticky"><div class="rbp-tools"><input class="rbp-search" type="search" placeholder="Search strains" aria-label="Search strains" value="' + (locked ? '' : esc(S.q)) + '"' + (locked ? ' readonly data-act="locked"' : ' data-act="search"') + '>';
     html += CHIPS.map(function (g) {
-      return '<div class="rbp-chipgroup"><span class="rbp-mono">' + g[0] + '</span>' + g[1].map(function (k) {
-        var on = !locked && S.sizes[k];
-        return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '"' + (L || ' data-act="size" data-k="' + k + '"') + ' aria-pressed="' + !!on + '">' + SIZE[k].chip + '</button>';
-      }).join('') + '</div>';
-    }).join('<span class="rbp-sep"></span>');
+      return chipGroups(g).map(function (cg) {
+        return '<div class="rbp-chipgroup"><span class="rbp-mono">' + cg[0] + '</span>' + cg[1].map(function (k) {
+          var on = !locked && S.sizes[k];
+          return '<button type="button" class="rbp-chip' + (on ? ' on' : '') + '"' + (L || ' data-act="size" data-k="' + k + '"') + ' aria-pressed="' + !!on + '" aria-label="' + SIZE[k].name + '">' + chipLabel(k, cg[2]) + '</button>';
+        }).join('') + '</div>';
+      }).join('<span class="rbp-sep"></span>');
+    }).join('<span class="rbp-sep"></span>').replace('<span class="rbp-sep"></span><div class="rbp-chipgroup"><span class="rbp-mono">' + GRP_NAME.g1, '<span class="rbp-break"></span><div class="rbp-chipgroup"><span class="rbp-mono">' + GRP_NAME.g1);   // joints start their own row
     if (!locked && (S.q || Object.keys(S.sizes).some(function (k) { return S.sizes[k]; }))) html += '<button type="button" class="rbp-clear" data-act="clear">Clear</button>';
     html += '</div>';
     var months = [];
