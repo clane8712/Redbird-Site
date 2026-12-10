@@ -866,9 +866,9 @@
 }
 },
 "plain": {
-"Hybrid": "img/t/any/Hybrid/_Redbird.png",
-"Indica": "img/t/any/Indica/_Redbird.png",
-"Sativa": "img/t/any/Sativa/_Redbird.png"
+"Hybrid": "img/t/any/Hybrid/Plain-Redbird.png",
+"Indica": "img/t/any/Indica/Plain-Redbird.png",
+"Sativa": "img/t/any/Sativa/Plain-Redbird.png"
 },
 "variantHash": {
 "img/t/any/Hybrid/Acai-Gelato.png": "b96f7bc84b6ad957",
@@ -1090,9 +1090,9 @@
 "img/t/any/Hybrid/Zaitai.png": "8b6da2711dd5787f",
 "img/t/any/Indica/Zaitai.png": "478cd1606e4664bb",
 "img/t/any/Sativa/Zaitai.png": "ae9b901fdd51dae4",
-"img/t/any/Hybrid/_Redbird.png": "4891541c314a77db",
-"img/t/any/Indica/_Redbird.png": "99fe0495e4addd82",
-"img/t/any/Sativa/_Redbird.png": "c48986f28166b2d2"
+"img/t/any/Hybrid/Plain-Redbird.png": "4891541c314a77db",
+"img/t/any/Indica/Plain-Redbird.png": "99fe0495e4addd82",
+"img/t/any/Sativa/Plain-Redbird.png": "c48986f28166b2d2"
 },
 "files": [
 {
