@@ -544,13 +544,17 @@
     var head = o.viewing ? esc(r.id) : o.updated ? 'Updated ' + esc(r.id) : 'Thanks, ' + esc(S.who.account);
     var sub = o.viewing ? (changeable ? 'Weeks 14 or more days out can be changed here. For sooner weeks, just reach out to your rep.' : 'These weeks are coming up soon. To make a change, reply to your confirmation email or call your rep.')
       : 'Reservation ' + esc(r.id) + (r.email ? ' · a copy is on its way to ' + esc(r.email) : '');
-    var html = '<div class="rbp-weeks"><section class="rbp-card"><div style="display:flex;gap:14px;align-items:center"><div class="rbp-check">' + (o.viewing ? '#' : '\u2713') + '</div><div><div class="rbp-bebas" style="font-size:30px;line-height:1">' + head + '</div>' +
+    var printed = new Date().toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    var html = '<div class="rbp-printhead"><img src="../img/e3c029787746d07f7ac7aabb57e33d83.svg" alt="Redbird"><div><b>Reservation ' + esc(r.id) + '</b>' + (S.who && S.who.account ? ' \u00b7 ' + esc(S.who.account) : '') +
+      '<br>Printed ' + esc(printed) + '. Amounts can change up to 14 days before each week.</div></div>';
+    html += '<div class="rbp-weeks"><section class="rbp-card rbp-donehead"><div style="display:flex;gap:14px;align-items:center"><div class="rbp-check">' + (o.viewing ? '#' : '\u2713') + '</div><div><div class="rbp-bebas" style="font-size:30px;line-height:1">' + head + '</div>' +
       '<div class="rbp-meta">' + sub + '</div></div></div></section>';
     html += resItemsHtml(r.items);
     html += '<section class="rbp-card rbp-rcard"><div class="rbp-totals"><div class="rbp-grand" style="border:0;margin:0;padding:0"><span>Total · ' + plural(r.units, 'unit') + '</span><span class="rbp-bebas">' + cents(r.total) + '</span></div></div></section>';
     if (r.notes) html += '<section class="rbp-card rbp-notecard"><div><span class="rbp-mono">Order note</span><p>' + esc(r.notes) + '</p></div></section>';
-    html += (changeable ? '<div class="rbp-actions"><button type="button" class="rbp-btn" data-act="edit">Change reservation</button><button type="button" class="rbp-btn ghost" data-act="askcancel">Cancel reservation</button></div>' +
-      '<p class="rbp-fine">You can change or cancel here up to 14 days before each week. Need a change after that? Reply to your confirmation email or call your rep. We\u2019re happy to help.</p>' : '') +
+    var printBtn = '<button type="button" class="rbp-btn ghost" data-act="print">Print</button>';
+    html += (changeable ? '<div class="rbp-actions"><button type="button" class="rbp-btn" data-act="edit">Change reservation</button><button type="button" class="rbp-btn ghost" data-act="askcancel">Cancel reservation</button>' + printBtn + '</div>' +
+      '<p class="rbp-fine">You can change or cancel here up to 14 days before each week. Need a change after that? Reply to your confirmation email or call your rep. We\u2019re happy to help.</p>' : '<div class="rbp-actions">' + printBtn + '</div>') +
       (S.err ? '<div class="rbp-msg err" role="alert">' + esc(S.err) + '</div>' : '') +
       '<p class="rbp-fine"><button type="button" class="rbp-textlink" data-act="new">Start a new reservation</button></p></div>';
     return html;
@@ -836,6 +840,7 @@
         else modal('Send this reservation?', plural(T.u, 'unit') + ' across ' + plural(T.w, 'delivery week') + ' for ' + money(T.d) + '.', 'Yes, send it', send, 'Go back');
         break;
       case 'edit': editSubmitted(); break;
+      case 'print': window.print(); break;
       case 'resend':
         var rid = el.getAttribute('data-id'); el.disabled = true; el.textContent = 'Sending…';
         postJSON(CFG.PORTAL_API, { action: 'resend', id: rid, email: S.who.email, account: S.who.account }).then(function (r) {

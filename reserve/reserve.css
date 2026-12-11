@@ -344,3 +344,18 @@ html, .rbp-q, .rbp-q button, button { touch-action: manipulation; }
 .rbp-tile { display: block; flex: none; width: 40px; height: 40px; border-radius: 7px; }
 .rbp-tile.sm { width: 34px; height: 34px; border-radius: 6px; }
 .rbp-nm, .rbp-sc-id { display: flex; align-items: center; gap: 10px; min-width: 0; }
+
+/* Dec 10: Print button on the reservation view. Print shows just the reservation: logo + ID line on top, weeks, totals, note. */
+.rbp-printhead { display: none; }
+@media print {
+  @page { margin: 12mm; }
+  body { background: #FFFFFF !important; }
+  body > header, body > footer, .rbp-hero, .rbp-sticky, .rbp-actions, .rbp-fine, .rbp-msg, .rbp-modal, .rbp-donehead { display: none !important; }
+  .rbp-main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .rbp-printhead { display: flex !important; gap: 16px; align-items: center; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 2px solid #111; font-size: 12px; line-height: 1.5; color: #111; }
+  .rbp-printhead img { height: 26px; width: auto; }
+  .rbp-printhead b { font-size: 15px; }
+  .rbp-card { box-shadow: none !important; border: 1px solid #DDD !important; break-inside: avoid; page-break-inside: avoid; margin-bottom: 10px !important; }
+  .rbp-weeks { gap: 0 !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
