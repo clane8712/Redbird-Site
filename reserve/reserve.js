@@ -907,6 +907,16 @@
     var p = new URLSearchParams(location.search);
     var c = (p.get('c') || p.get('contactId') || '').trim();
     var acct = p.get('acct') || p.get('account') || '', email = (p.get('email') || '').trim().toLowerCase();
+    // Dec 12: opened from the QR code on a QA packet cover (?src=qa&o=ORD-#####): tell the website script once
+    try {
+      var qp = new URLSearchParams(location.search), src = qp.get('src');
+      if (src) {
+        var k = stored('rb_scan_k') || (Date.now().toString(36) + Math.random().toString(36).slice(2, 8));
+        try { localStorage.setItem('rb_scan_k', k); } catch (e) {}
+        new Image().src = 'https://script.google.com/macros/s/AKfycbyFdZ_66UyH91jjrsUxAEfjj0xXy6J_MzsqPw8YAqeX-p__QlIE4yfAfFKEQ9g26njELg/exec?action=scan&src=' +
+          encodeURIComponent(src) + '&o=' + encodeURIComponent(qp.get('o') || '') + '&s=' + encodeURIComponent(qp.get('s') || '') + '&pg=reserve&k=' + k;
+      }
+    } catch (e) {}
     var remembered = stored('rb_portal_email');
     render();
     loadThumbs();
