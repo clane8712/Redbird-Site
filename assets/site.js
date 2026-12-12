@@ -293,7 +293,7 @@ function capsToTitle_(t) {
     f = fresh(f, dkey(new Date()));
     var V = {}, lineup = f.lineup || [], beta = f.beta || [], shops = f.shops || [], land = f.landing || [];
     // Nov 5: years that roll over on their own (footer, "11 years of genetics")
-    var Y = new Date().getFullYear(); V.__RB_YEAR__ = String(Y); V.__RB_GEN_YEARS__ = Math.floor((Y - 2015) / 5) * 5 + '+';   // 10+ until 2030, then 15+, 20+ in 2035 ...
+    var Y = new Date().getFullYear(); V.__RB_YEAR__ = String(Y); V.__RB_GEN_YEARS__ = Math.floor((Y - 2013) / 5) * 5 + '+';   // 10+ until 2030, then 15+, 20+ in 2035 ...
     V.__RB_CONST__ = constellation(f);
     var year = (f.asOf || '').slice(0, 4), TYPE = {};
     lineup.forEach(function (x) { TYPE[x.name] = x.type; });
